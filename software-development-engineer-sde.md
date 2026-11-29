@@ -444,122 +444,10 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 43. Software Engineer - Market Data Remote - EMEA at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/software-engineer-market-data-remote-emea-alpaca)
 
 ---
 
-### 44. Lead Security Engineer - Vulnerability Response at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-security-engineer-vulnerability-response-remote-cloudlinux)
-
----
-
-### 45. Senior Software Engineer New Markets Remote at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-software-engineer-new-markets-remote-alpaca)
-
----
-
-### 46. Senior ML Engineer at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-ml-engineer-cloudlinux)
-
----
-
-### 47. Senior Compensation Operations Manager at Camunda
-
-💰 **Salary**: $100,600-$258,400 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-compensation-operations-manager-camunda)
-
----
-
-### 48. Senior Full-Stack Engineer - Internal Tools Remote - North America - South America at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-full-stack-engineer-internal-tools-remote-north-america-south-america-alpaca)
-
----
-
-### 49. Product Manager - Institution Business Hong Kong; Taiwan at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-manager-institution-business-hong-kong-taiwan-binance)
-
----
-
-### 50. Senior Software Engineer - Trading at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-software-engineer-trading-alpaca)
-
----
-
-### 51. Senior Assigned Support Engineer-(Designated / Premier Support) at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-assigned-support-engineer-gitlab)
-
----
-
-### 52. Graduate Software Engineer at CloudLinux at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/graduate-software-engineer-at-cloudlinux-cloudlinux)
-
----
-
-### 53. Senior iOS Engineer for Places Client Team at Raya
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-ios-engineer-for-places-client-team-raya)
-
----
-
-
----
-
-**Total Jobs**: 53 positions available
+**Total Jobs**: 42 positions available
 
 ---
 
@@ -587,6 +475,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:01 UTC_
+_Last updated: November 29, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
