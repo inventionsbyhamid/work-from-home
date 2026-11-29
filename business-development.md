@@ -244,32 +244,10 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 24. Strategic Account Executive, Financial Services at GitLab
-
-💰 **Salary**: $114,800-$186,600 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/strategic-account-executive-financial-services-gitlab)
 
 ---
 
-### 25. Customer Growth Manager at Uscreen at Uscreen
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/customer-growth-manager-at-uscreen-uscreen)
-
----
-
-
----
-
-**Total Jobs**: 25 positions available
+**Total Jobs**: 23 positions available
 
 ---
 
@@ -297,6 +275,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:00 UTC_
+_Last updated: November 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
