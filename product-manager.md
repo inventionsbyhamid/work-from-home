@@ -202,44 +202,10 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 19. Senior Compensation Operations Manager at Camunda
-
-💰 **Salary**: $100,600-$258,400 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-compensation-operations-manager-camunda)
 
 ---
 
-### 20. Product Manager - Institution Business Hong Kong; Taiwan at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-manager-institution-business-hong-kong-taiwan-binance)
-
----
-
-### 21. Staff User Researcher Remote at Coinbase
-
-💰 **Salary**: $216,790-$228,200 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/staff-user-researcher-remote-coinbase)
-
----
-
-
----
-
-**Total Jobs**: 21 positions available
+**Total Jobs**: 18 positions available
 
 ---
 
@@ -267,6 +233,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:00 UTC_
+_Last updated: November 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
