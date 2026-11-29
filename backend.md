@@ -378,70 +378,10 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 37. Software Engineer - Market Data Remote - EMEA at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/software-engineer-market-data-remote-emea-alpaca)
 
 ---
 
-### 38. Engineering Manager, Switchboard Remote at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-switchboard-remote-gitlab)
-
----
-
-### 39. Senior Software Engineer New Markets Remote at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-software-engineer-new-markets-remote-alpaca)
-
----
-
-### 40. Senior ML Engineer at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-ml-engineer-cloudlinux)
-
----
-
-### 41. Senior Full-Stack Engineer - Internal Tools Remote - North America - South America at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-full-stack-engineer-internal-tools-remote-north-america-south-america-alpaca)
-
----
-
-### 42. Senior Software Engineer - Trading at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-software-engineer-trading-alpaca)
-
----
-
-
----
-
-**Total Jobs**: 42 positions available
+**Total Jobs**: 36 positions available
 
 ---
 
@@ -469,6 +409,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:00 UTC_
+_Last updated: November 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
