@@ -252,42 +252,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 24. Senior Talent Brand Manager at GitLab
-
-💰 **Salary**: $115,200-$194,400 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-talent-brand-manager-gitlab)
 
 ---
 
-### 25. SEO & Analytics Strategist at Fueled
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/seo-analytics-strategist-fueled)
-
----
-
-### 26. Customer Growth Manager at Uscreen at Uscreen
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/customer-growth-manager-at-uscreen-uscreen)
-
----
-
-
----
-
-**Total Jobs**: 26 positions available
+**Total Jobs**: 23 positions available
 
 ---
 
@@ -315,6 +283,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:00 UTC_
+_Last updated: November 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
