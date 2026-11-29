@@ -214,40 +214,10 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 21. Engineering Manager, Switchboard Remote at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-switchboard-remote-gitlab)
 
 ---
 
-### 22. Senior Assigned Support Engineer-(Designated / Premier Support) at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-assigned-support-engineer-gitlab)
-
----
-
-### 23. Graduate Software Engineer at CloudLinux at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/graduate-software-engineer-at-cloudlinux-cloudlinux)
-
----
-
-
----
-
-**Total Jobs**: 23 positions available
+**Total Jobs**: 20 positions available
 
 ---
 
@@ -275,6 +245,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:00 UTC_
+_Last updated: November 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
