@@ -18,36 +18,37 @@ We aggregate and curate remote job listings from top companies across the globe.
 
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
-- 🏠 **[AI/ML](ai-ml.md)** - 21 remote jobs available
+- 🏠 **[AI/ML](ai-ml.md)** - 20 remote jobs available
 - 🏠 **[Admin](admin-role.md)** - 9 remote jobs available
 - 🏠 **[Android Developer](android-developer.md)** - 4 remote jobs available
-- 🏠 **[Backend](backend.md)** - 42 remote jobs available
-- 🏠 **[Business Development](business-development.md)** - 25 remote jobs available
+- 🏠 **[Backend](backend.md)** - 36 remote jobs available
+- 🏠 **[Business Development](business-development.md)** - 23 remote jobs available
 - 🏠 **[Copywriter](copywriter.md)** - 2 remote jobs available
-- 🏠 **[Customer Success](customer-success.md)** - 7 remote jobs available
-- 🏠 **[Customer Support](customer-support.md)** - 11 remote jobs available
+- 🏠 **[Customer Success](customer-success.md)** - 6 remote jobs available
+- 🏠 **[Customer Support](customer-support.md)** - 10 remote jobs available
 - 🏠 **[Data Analyst](data-analyst.md)** - 16 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 23 remote jobs available
-- 🏠 **[Engineering Manager](engineering-manager.md)** - 26 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 20 remote jobs available
+- 🏠 **[Engineering Manager](engineering-manager.md)** - 23 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 4 remote jobs available
-- 🏠 **[Finance](finance.md)** - 21 remote jobs available
-- 🏠 **[Frontend](frontend.md)** - 5 remote jobs available
-- 🏠 **[Fullstack](fullstack.md)** - 14 remote jobs available
+- 🏠 **[Finance](finance.md)** - 19 remote jobs available
+- 🏠 **[Frontend](frontend.md)** - 3 remote jobs available
+- 🏠 **[Fullstack](fullstack.md)** - 13 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 3 remote jobs available
-- 🏠 **[HR](hr.md)** - 11 remote jobs available
+- 🏠 **[HR](hr.md)** - 10 remote jobs available
 - 🏠 **[Intern](intern.md)** - 1 remote job available
 - 🏠 **[Legal](legal.md)** - 6 remote jobs available
-- 🏠 **[Marketing](marketing.md)** - 26 remote jobs available
+- 🏠 **[Marketing](marketing.md)** - 23 remote jobs available
 - 🏠 **[Product Designer](product-designer.md)** - 4 remote jobs available
-- 🏠 **[Product Manager](product-manager.md)** - 21 remote jobs available
+- 🏠 **[Product Manager](product-manager.md)** - 18 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 7 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 3 remote jobs available
-- 🏠 **[Research](research.md)** - 10 remote jobs available
-- 🏠 **[Sales](sales.md)** - 23 remote jobs available
-- 🏠 **[Security Engineer](security-engineer.md)** - 15 remote jobs available
+- 🏠 **[Research](research.md)** - 9 remote jobs available
+- 🏠 **[Sales](sales.md)** - 20 remote jobs available
+- 🏠 **[Security Engineer](security-engineer.md)** - 14 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 3 remote jobs available
-- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 53 remote jobs available
+- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 42 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 2 remote jobs available
+- 🏠 **[Video Editor](video-editor.md)** - 1 remote job available
 
 
 ---
@@ -56,7 +57,17 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Sales Expression of Interest at GitLab
+### 1. Video Editor at Winona
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Video Editor
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/video-editor-winona)
+
+---
+
+### 2. Sales Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -66,7 +77,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 2. Binance Accelerator Program - Monitorship at Binance
+### 3. Binance Accelerator Program - Monitorship at Binance
 
 🌍 **Location**: Worldwide
 
@@ -76,7 +87,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 3. Art Manager, Creative Services at Yodo1
+### 4. Art Manager, Creative Services at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -86,7 +97,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 4. Revenue Operations Manager at Canonical
+### 5. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -96,7 +107,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 5. Recruiter, R&D (APJ) at GitLab
+### 6. Recruiter, R&D (APJ) at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -106,7 +117,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 6. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
+### 7. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -116,7 +127,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 7. Engineering Manager Expression of Interest at GitLab
+### 8. Engineering Manager Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -126,7 +137,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 8. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 9. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -136,7 +147,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 9. Head of Mergers and Acquisitions at Supabase
+### 10. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -146,7 +157,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 10. Product Security Engineer at Supabase
+### 11. Product Security Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -156,7 +167,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 11. Engineering Productivity Engineer at Supabase
+### 12. Engineering Productivity Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -166,7 +177,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 12. Head of Strategic Finance at SafetyWing
+### 13. Head of Strategic Finance at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -176,7 +187,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 13. Macro Research Analyst at Binance
+### 14. Macro Research Analyst at Binance
 
 🌍 **Location**: Worldwide
 
@@ -186,7 +197,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 14. Internal IT Manager at Clutch
+### 15. Internal IT Manager at Clutch
 
 🌍 **Location**: Worldwide
 
@@ -196,7 +207,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 15. Senior People Business Partner, GTM at LiveKit
+### 16. Senior People Business Partner, GTM at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -206,7 +217,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 16. Senior Full Stack Software Engineer II, Agentic Apps at Kit
+### 17. Senior Full Stack Software Engineer II, Agentic Apps at Kit
 
 💰 **Salary**: $186,000 USD
 
@@ -218,7 +229,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 17. Junior Market Analyst at MEYA HOLDINGS LTD
+### 18. Junior Market Analyst at MEYA HOLDINGS LTD
 
 🌍 **Location**: Worldwide
 
@@ -228,7 +239,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 18. Global Settlements Associate 1 at Alpaca
+### 19. Global Settlements Associate 1 at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -238,23 +249,13 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 19. AI Native Chief of Staff to CEO at Paradox
+### 20. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Executive Assistant
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ai-native-chief-of-staff-to-ceo-paradox)
-
----
-
-### 20. Backend Software Engineer, Interfaces at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/backend-software-engineer-interfaces-supabase)
 
 ---
 
@@ -284,6 +285,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:00 UTC_
+_Last updated: November 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
