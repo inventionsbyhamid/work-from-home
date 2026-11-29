@@ -246,40 +246,10 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 24. Engineering Manager, Switchboard Remote at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-switchboard-remote-gitlab)
 
 ---
 
-### 25. Staff Frontend Engineer at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/staff-frontend-engineer-gitlab)
-
----
-
-### 26. Senior Software Engineer - Trading at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-software-engineer-trading-alpaca)
-
----
-
-
----
-
-**Total Jobs**: 26 positions available
+**Total Jobs**: 23 positions available
 
 ---
 
@@ -307,6 +277,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:00 UTC_
+_Last updated: November 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
