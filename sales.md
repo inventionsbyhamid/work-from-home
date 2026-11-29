@@ -212,46 +212,10 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 21. Strategic Account Executive, Financial Services at GitLab
-
-💰 **Salary**: $114,800-$186,600 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/strategic-account-executive-financial-services-gitlab)
 
 ---
 
-### 22. Enterprise Account Executive at Halcyon
-
-💰 **Salary**: $120,000-$160,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/enterprise-account-executive-full-time-halcyon)
-
----
-
-### 23. Lead Associate - Financial Wellness Planning & Advisory Services at Empower
-
-💰 **Salary**: $65,600-$92,675 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-associate-financial-wellness-planning-advisory-services-empower)
-
----
-
-
----
-
-**Total Jobs**: 23 positions available
+**Total Jobs**: 20 positions available
 
 ---
 
@@ -279,6 +243,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 28, 2026 at 00:01 UTC_
+_Last updated: November 29, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
