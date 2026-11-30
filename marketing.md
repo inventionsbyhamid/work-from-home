@@ -240,22 +240,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 23. Senior Growth Marketing Manager at DuckDuckGo
-
-💰 **Salary**: $178,500 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-growth-marketing-manager-duckduckgo)
 
 ---
 
-
----
-
-**Total Jobs**: 23 positions available
+**Total Jobs**: 22 positions available
 
 ---
 
@@ -283,6 +271,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 29, 2026 at 00:00 UTC_
+_Last updated: November 30, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
