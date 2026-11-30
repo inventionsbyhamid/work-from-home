@@ -182,40 +182,10 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 18. Partner Solutions Architect, AI Builder Platforms at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/partner-solutions-architect-ai-builder-platforms-supabase)
 
 ---
 
-### 19. Senior Manager, Customer Expansion at Dandy
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-manager-customer-expansion-dandy)
-
----
-
-### 20. Strategic Account Executive - MENA Remote, KSA; Remote, UAE at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/strategic-account-executive-mena-remote-ksa-remote-uae-gitlab)
-
----
-
-
----
-
-**Total Jobs**: 20 positions available
+**Total Jobs**: 17 positions available
 
 ---
 
@@ -243,6 +213,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 29, 2026 at 00:01 UTC_
+_Last updated: November 30, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
