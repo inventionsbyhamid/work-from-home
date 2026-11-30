@@ -8,7 +8,31 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ## Available Positions (Last 30 Days)
 
-### 1. Revenue Operations Manager at Canonical
+### 1. Global Controller Americas at Customer.io
+
+💰 **Salary**: $250,000-$280,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Finance
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-controller-americas-customer-io)
+
+---
+
+### 2. Accounting Manager at Customer.io
+
+💰 **Salary**: $105,000-$122,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Finance
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/accounting-manager-customer-io)
+
+---
+
+### 3. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +42,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 2. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 4. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +52,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 3. Head of Mergers and Acquisitions at Supabase
+### 5. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +62,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 4. Head of Strategic Finance at SafetyWing
+### 6. Head of Strategic Finance at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +72,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 5. Macro Research Analyst at Binance
+### 7. Macro Research Analyst at Binance
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +82,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 6. Junior Market Analyst at MEYA HOLDINGS LTD
+### 8. Junior Market Analyst at MEYA HOLDINGS LTD
 
 🌍 **Location**: Worldwide
 
@@ -68,7 +92,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 7. Global Settlements Associate 1 at Alpaca
+### 9. Global Settlements Associate 1 at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -78,7 +102,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 8. Financial Data Manager at Counterpart
+### 10. Financial Data Manager at Counterpart
 
 💰 **Salary**: $150,000-$180,000 USD
 
@@ -90,7 +114,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 9. VIP & Institutional Sales Australia at Binance
+### 11. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +124,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 10. Procurement Lead at Supabase
+### 12. Procurement Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -110,7 +134,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 11. Operations Analyst, Market Data at Alpaca
+### 13. Operations Analyst, Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -120,7 +144,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 12. Junior Crypto Market Analyst at Hillside Piers Ltd
+### 14. Junior Crypto Market Analyst at Hillside Piers Ltd
 
 🌍 **Location**: Worldwide
 
@@ -130,7 +154,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 13. Senior Accountant at Counterpart
+### 15. Senior Accountant at Counterpart
 
 💰 **Salary**: $110,000-$130,000 USD
 
@@ -142,7 +166,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 14. Senior Manager, Total Rewards at Camunda
+### 16. Senior Manager, Total Rewards at Camunda
 
 💰 **Salary**: $183,000-$295,100 USD
 
@@ -154,7 +178,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 15. Project Manager Remote - EMEA at Alpaca
+### 17. Project Manager Remote - EMEA at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -164,7 +188,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 16. Senior Business Operations Manager at Clutch
+### 18. Senior Business Operations Manager at Clutch
 
 💰 **Salary**: $136,000-$180,000 USD
 
@@ -176,7 +200,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 17. Sanctions Operations Analyst (1 year contract) at Binance
+### 19. Sanctions Operations Analyst (1 year contract) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -186,7 +210,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 18. Senior Accountant North America - Remote at Alpaca
+### 20. Senior Accountant North America - Remote at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -196,7 +220,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 19. Financial Coach at Empower
+### 21. Financial Coach at Empower
 
 💰 **Salary**: $58,500-$72,000 USD
 
@@ -211,7 +235,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-**Total Jobs**: 19 positions available
+**Total Jobs**: 21 positions available
 
 ---
 
@@ -239,6 +263,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 29, 2026 at 00:00 UTC_
+_Last updated: November 30, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
