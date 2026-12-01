@@ -226,30 +226,10 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 22. Engineering Manager - Git & Gitaly Operations at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-git-gitaly-operations-gitlab)
 
 ---
 
-### 23. Sales Engineer at Coalesce at Coalesce
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/sales-engineer-at-coalesce-coalesce)
-
----
-
-
----
-
-**Total Jobs**: 23 positions available
+**Total Jobs**: 21 positions available
 
 ---
 
@@ -277,6 +257,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 30, 2026 at 00:00 UTC_
+_Last updated: December 01, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
