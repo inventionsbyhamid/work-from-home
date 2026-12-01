@@ -192,32 +192,10 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 19. Engineering Manager - Git & Gitaly Operations at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-git-gitaly-operations-gitlab)
 
 ---
 
-### 20. Senior Assigned Support Engineer (AMER) at GitLab
-
-💰 **Salary**: $126,400-$213,600 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-assigned-support-engineer-remote-gitlab)
-
----
-
-
----
-
-**Total Jobs**: 20 positions available
+**Total Jobs**: 18 positions available
 
 ---
 
@@ -245,6 +223,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 30, 2026 at 00:00 UTC_
+_Last updated: December 01, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
