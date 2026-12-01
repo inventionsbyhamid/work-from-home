@@ -194,30 +194,10 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 18. Product Manager, AI and EdTech at Paradox
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-manager-ai-and-edtech-paradox)
 
 ---
 
-### 19. Head of Product - AI & Behavioral Science (Dubai, Paris, Lisbon, or Remote) at Paradox
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-product-ai-behavioral-science-paradox)
-
----
-
-
----
-
-**Total Jobs**: 19 positions available
+**Total Jobs**: 17 positions available
 
 ---
 
@@ -245,6 +225,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: November 30, 2026 at 00:00 UTC_
+_Last updated: December 01, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
