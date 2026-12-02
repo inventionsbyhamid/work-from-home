@@ -18,7 +18,7 @@ We aggregate and curate remote job listings from top companies across the globe.
 
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
-- 🏠 **[AI/ML](ai-ml.md)** - 18 remote jobs available
+- 🏠 **[AI/ML](ai-ml.md)** - 17 remote jobs available
 - 🏠 **[Admin](admin-role.md)** - 9 remote jobs available
 - 🏠 **[Android Developer](android-developer.md)** - 3 remote jobs available
 - 🏠 **[Backend](backend.md)** - 36 remote jobs available
@@ -26,28 +26,28 @@ Click on any category below to see all available remote positions. **All jobs ar
 - 🏠 **[Copywriter](copywriter.md)** - 2 remote jobs available
 - 🏠 **[Customer Success](customer-success.md)** - 5 remote jobs available
 - 🏠 **[Customer Support](customer-support.md)** - 9 remote jobs available
-- 🏠 **[Data Analyst](data-analyst.md)** - 15 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 18 remote jobs available
+- 🏠 **[Data Analyst](data-analyst.md)** - 13 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 17 remote jobs available
 - 🏠 **[Engineering Manager](engineering-manager.md)** - 21 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 4 remote jobs available
 - 🏠 **[Finance](finance.md)** - 22 remote jobs available
 - 🏠 **[Frontend](frontend.md)** - 3 remote jobs available
-- 🏠 **[Fullstack](fullstack.md)** - 13 remote jobs available
+- 🏠 **[Fullstack](fullstack.md)** - 12 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 3 remote jobs available
-- 🏠 **[HR](hr.md)** - 10 remote jobs available
+- 🏠 **[HR](hr.md)** - 9 remote jobs available
 - 🏠 **[Intern](intern.md)** - 1 remote job available
 - 🏠 **[Legal](legal.md)** - 6 remote jobs available
-- 🏠 **[Marketing](marketing.md)** - 22 remote jobs available
+- 🏠 **[Marketing](marketing.md)** - 23 remote jobs available
 - 🏠 **[Product Designer](product-designer.md)** - 3 remote jobs available
-- 🏠 **[Product Manager](product-manager.md)** - 17 remote jobs available
+- 🏠 **[Product Manager](product-manager.md)** - 15 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 7 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 3 remote jobs available
 - 🏠 **[Research](research.md)** - 8 remote jobs available
 - 🏠 **[Sales](sales.md)** - 16 remote jobs available
-- 🏠 **[Security Engineer](security-engineer.md)** - 14 remote jobs available
+- 🏠 **[Security Engineer](security-engineer.md)** - 13 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 3 remote jobs available
-- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 39 remote jobs available
-- 🏠 **[Technical Writer](technical-writer.md)** - 1 remote job available
+- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 36 remote jobs available
+- 🏠 **[Technical Writer](technical-writer.md)** - 2 remote jobs available
 - 🏠 **[Video Editor](video-editor.md)** - 1 remote job available
 
 
@@ -57,7 +57,69 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Compliance Head of Business Advisory at Binance
+### 1. Engineering Manager, Americas at Customer.io
+
+💰 **Salary**: $185,000-$215,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Engineering Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-americas-customer-io)
+
+---
+
+### 2. Inside Account Executive at Dandy
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/inside-account-executive-dandy)
+
+---
+
+### 3. Senior Business Development Executive, Web3 Security at Nethermind
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-business-development-executive-web3-security-nethermind)
+
+---
+
+### 4. Staff Developer Advocate, Content at LiveKit
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/staff-developer-advocate-content-livekit)
+
+---
+
+### 5. Senior Infrastructure Engineer at LiveKit
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Backend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-infrastructure-engineer-livekit)
+
+---
+
+### 6. Technical Writer at GitLab
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Technical Writer
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/technical-writer-gitlab)
+
+---
+
+### 7. Compliance Head of Business Advisory at Binance
 
 🌍 **Location**: Worldwide
 
@@ -67,7 +129,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 2. Staff Software Engineer, Backend at Customer.io
+### 8. Staff Software Engineer, Backend at Customer.io
 
 💰 **Salary**: $200,000-$240,000 USD
 
@@ -79,7 +141,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 3. Global Controller Americas at Customer.io
+### 9. Global Controller Americas at Customer.io
 
 💰 **Salary**: $250,000-$280,000 USD
 
@@ -91,7 +153,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 4. Accounting Manager at Customer.io
+### 10. Accounting Manager at Customer.io
 
 💰 **Salary**: $105,000-$122,000 USD
 
@@ -103,7 +165,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 5. Senior Product Manager, Workflows at Customer.io
+### 11. Senior Product Manager, Workflows at Customer.io
 
 💰 **Salary**: $170,000-$240,000 USD
 
@@ -115,7 +177,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 6. Video Editor at Winona
+### 12. Video Editor at Winona
 
 🌍 **Location**: Worldwide
 
@@ -125,7 +187,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 7. Sales Expression of Interest at GitLab
+### 13. Sales Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -135,7 +197,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 8. Binance Accelerator Program - Monitorship at Binance
+### 14. Binance Accelerator Program - Monitorship at Binance
 
 🌍 **Location**: Worldwide
 
@@ -145,7 +207,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 9. Art Manager, Creative Services at Yodo1
+### 15. Art Manager, Creative Services at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -155,7 +217,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 10. Revenue Operations Manager at Canonical
+### 16. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -165,7 +227,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 11. Recruiter, R&D (APJ) at GitLab
+### 17. Recruiter, R&D (APJ) at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -175,7 +237,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 12. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
+### 18. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -185,7 +247,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 13. Engineering Manager Expression of Interest at GitLab
+### 19. Engineering Manager Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -195,73 +257,13 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 14. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 20. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Business Development
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-crypto-as-a-service-partnership-senior-specialist-binance)
-
----
-
-### 15. Head of Mergers and Acquisitions at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-mergers-and-acquisitions-supabase)
-
----
-
-### 16. Product Security Engineer at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-security-engineer-supabase)
-
----
-
-### 17. Engineering Productivity Engineer at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-productivity-engineer-supabase)
-
----
-
-### 18. Head of Strategic Finance at SafetyWing
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-strategic-finance-safetywing)
-
----
-
-### 19. Macro Research Analyst at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Research
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/macro-research-analyst-binance)
-
----
-
-### 20. Internal IT Manager at Clutch
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Admin
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/internal-it-manager-clutch)
 
 ---
 
@@ -291,6 +293,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 01, 2026 at 00:00 UTC_
+_Last updated: December 02, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
