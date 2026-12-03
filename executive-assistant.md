@@ -38,22 +38,10 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ---
 
-### 4. Senior Director Compliance Monitoring & Surveillance at Empower
-
-💰 **Salary**: $144,900-$210,075 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Executive Assistant
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-director-compliance-monitoring-surveillance-empower)
 
 ---
 
-
----
-
-**Total Jobs**: 4 positions available
+**Total Jobs**: 3 positions available
 
 ---
 
@@ -81,6 +69,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 02, 2026 at 00:00 UTC_
+_Last updated: December 03, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
