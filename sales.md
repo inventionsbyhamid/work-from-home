@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Inside Account Executive at Dandy
+### 1. Enterprise Account Executive III - Netherlands at Camunda
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/enterprise-account-executive-iii-netherlands-camunda)
+
+---
+
+### 2. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 2. Senior Business Development Executive, Web3 Security at Nethermind
+### 3. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +38,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 3. Sales Expression of Interest at GitLab
+### 4. Sales Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +48,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 4. Revenue Operations Manager at Canonical
+### 5. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +58,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 5. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 6. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +68,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 6. Sales Engineer at Dandy
+### 7. Sales Engineer at Dandy
 
 💰 **Salary**: $84,000-$105,000 USD
 
@@ -70,7 +80,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 7. Business Development, VIP Acquisition Lead at Phantom
+### 8. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +90,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 8. Senior Sales Engineer - Benelux at Camunda
+### 9. Senior Sales Engineer - Benelux at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +100,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 9. VIP & Institutional Sales Australia at Binance
+### 10. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +110,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 10. Enterprise Sales Development Representative at LiveKit
+### 11. Enterprise Sales Development Representative at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -110,7 +120,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 11. Go To Market Strategic Planning Lead at Supabase
+### 12. Go To Market Strategic Planning Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -120,7 +130,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 12. Technical Enablement Engineer at LiveKit
+### 13. Technical Enablement Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -130,7 +140,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 13. Staff GTM Systems Engineer at LiveKit
+### 14. Staff GTM Systems Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -140,7 +150,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 14. Financial Coach at Empower
+### 15. Financial Coach at Empower
 
 💰 **Salary**: $58,500-$72,000 USD
 
@@ -152,23 +162,13 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 15. Retention Specialist (English and Punjabi) at Bobtail
+### 16. Retention Specialist (English and Punjabi) at Bobtail
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Sales
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/retention-specialist-bobtail)
-
----
-
-### 16. Technical Account Manager- DACH at Camunda
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/technical-account-manager-dach-camunda)
 
 ---
 
@@ -203,6 +203,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 02, 2026 at 00:01 UTC_
+_Last updated: December 03, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
