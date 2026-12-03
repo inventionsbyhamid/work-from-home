@@ -214,46 +214,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 21. Senior Product Manager, Growth at beehiiv
-
-💰 **Salary**: $145,000-$160,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-product-manager-growth-beehiiv)
 
 ---
 
-### 22. Growth Lead, Marketplace at Circle
-
-💰 **Salary**: $147,000-$160,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/growth-lead-marketplace-circle)
-
----
-
-### 23. Regional Marketing Manager, ANZ Asia & Pacific at Cloudbeds
-
-💰 **Salary**: $80,000-$100,000 AUD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/regional-marketing-manager-anz-asia-pacific-cloudbeds)
-
----
-
-
----
-
-**Total Jobs**: 23 positions available
+**Total Jobs**: 20 positions available
 
 ---
 
@@ -281,6 +245,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 02, 2026 at 00:00 UTC_
+_Last updated: December 03, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
