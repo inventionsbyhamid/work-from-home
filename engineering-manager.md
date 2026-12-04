@@ -176,42 +176,10 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 17. Senior Manager of Visual Design at Dandy
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-manager-of-visual-design-dandy)
 
 ---
 
-### 18. Product Owner, Innovation Team at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-owner-innovation-team-cloudlinux)
-
----
-
-### 19. Senior Architect, Enterprise Agentic Automation at Camunda
-
-💰 **Salary**: $171,100-$275,800 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-architect-enterprise-agentic-automation-camunda)
-
----
-
-
----
-
-**Total Jobs**: 19 positions available
+**Total Jobs**: 16 positions available
 
 ---
 
@@ -239,6 +207,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 03, 2026 at 00:00 UTC_
+_Last updated: December 04, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
