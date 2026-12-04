@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Graphic Design** from the past 30 
 
 ## Available Positions (Last 30 Days)
 
-### 1. Art Manager, Creative Services at Yodo1
+### 1. Advertising Marketing Designer at Winona
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Graphic Design
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/advertising-marketing-designer-winona)
+
+---
+
+### 2. Art Manager, Creative Services at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -18,23 +28,13 @@ Latest **100% remote** job opportunities in **Graphic Design** from the past 30 
 
 ---
 
-### 2. Email Designer at Winona
+### 3. Email Designer at Winona
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Graphic Design
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/email-designer-winona)
-
----
-
-### 3. Senior Manager of Visual Design at Dandy
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Graphic Design
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-manager-of-visual-design-dandy)
 
 ---
 
@@ -69,6 +69,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 03, 2026 at 00:00 UTC_
+_Last updated: December 04, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
