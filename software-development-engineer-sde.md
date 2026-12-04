@@ -320,64 +320,10 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 31. Lead Engineer, Frontier Traders at Solana
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-engineer-frontier-traders-solana)
 
 ---
 
-### 32. Financial Data Engineer, AI/LLM at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/financial-data-engineer-ai-llm-binance)
-
----
-
-### 33. Lead Analyst Digital Accelerator at Empower
-
-💰 **Salary**: $96,100-$135,700 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-analyst-digital-accelerator-empower)
-
----
-
-### 34. Product Owner, Innovation Team at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-owner-innovation-team-cloudlinux)
-
----
-
-### 35. Backend Engineer, Source Code: Repository Services (Ruby) Remote at GitLab
-
-💰 **Salary**: $115,200-$194,400 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/backend-engineer-source-code-repository-servicesremote-gitlab)
-
----
-
-
----
-
-**Total Jobs**: 35 positions available
+**Total Jobs**: 30 positions available
 
 ---
 
@@ -405,6 +351,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 03, 2026 at 00:01 UTC_
+_Last updated: December 04, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
