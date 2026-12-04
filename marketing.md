@@ -8,7 +8,37 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ## Available Positions (Last 30 Days)
 
-### 1. Staff Developer Advocate, Content at LiveKit
+### 1. Senior Performance Marketing Manager at Chess
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-performance-marketing-manager-remote-chess)
+
+---
+
+### 2. Binance Accelerator Program - Marketing (South East Asia) at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/binance-accelerator-program-marketing-binance)
+
+---
+
+### 3. Advertising Marketing Designer at Winona
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/advertising-marketing-designer-winona)
+
+---
+
+### 4. Staff Developer Advocate, Content at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +48,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 2. Art Manager, Creative Services at Yodo1
+### 5. Art Manager, Creative Services at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +58,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 3. Paid Media Specialist at Kinsta
+### 6. Paid Media Specialist at Kinsta
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +68,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 4. Email Designer at Winona
+### 7. Email Designer at Winona
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +78,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 5. Influencer and Media Manager at Yodo1
+### 8. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +88,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 6. Demand Generation Lead at Applaudo
+### 9. Demand Generation Lead at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -68,7 +98,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 7. Senior Product Marketing Manager at Uscreen
+### 10. Senior Product Marketing Manager at Uscreen
 
 🌍 **Location**: Worldwide
 
@@ -78,7 +108,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 8. Lifecycle QA Specialist (Email and SMS) at Winona
+### 11. Lifecycle QA Specialist (Email and SMS) at Winona
 
 🌍 **Location**: Worldwide
 
@@ -88,7 +118,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 9. AI Native Head of Growth at Paradox
+### 12. AI Native Head of Growth at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -98,7 +128,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 10. Senior Performance Marketing Strategist at Superside
+### 13. Senior Performance Marketing Strategist at Superside
 
 🌍 **Location**: Worldwide
 
@@ -108,7 +138,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 11. AI-Native Creative Director, Brand and Content at Paradox
+### 14. AI-Native Creative Director, Brand and Content at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -118,7 +148,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 12. Senior Product Marketing Manager, Scaling Creators at Kit
+### 15. Senior Product Marketing Manager, Scaling Creators at Kit
 
 💰 **Salary**: $166,000 USD
 
@@ -130,7 +160,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 13. Developer Community and Events Lead at Supabase
+### 16. Developer Community and Events Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -140,7 +170,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 14. Go To Market Strategic Planning Lead at Supabase
+### 17. Go To Market Strategic Planning Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -150,7 +180,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 15. Marketing Operations Manager (Fixed Term) at SafetyWing
+### 18. Marketing Operations Manager (Fixed Term) at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -160,7 +190,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 16. Partner Program Lead (U.S.) Marketing at beehiiv
+### 19. Partner Program Lead (U.S.) Marketing at beehiiv
 
 💰 **Salary**: $130,000-$215,000 USD
 
@@ -172,7 +202,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 17. Senior Developer Relations Leader for Supabase at Supabase
+### 20. Senior Developer Relations Leader for Supabase at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -182,7 +212,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 18. Growth Copywriter at Winona
+### 21. Growth Copywriter at Winona
 
 🌍 **Location**: Worldwide
 
@@ -192,7 +222,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 19. Senior Performance Marketing Manager at Fingerprint
+### 22. Senior Performance Marketing Manager at Fingerprint
 
 💰 **Salary**: $148,000-$200,000 USD
 
@@ -204,20 +234,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 20. Senior Manager of Visual Design at Dandy
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-manager-of-visual-design-dandy)
 
 ---
 
-
----
-
-**Total Jobs**: 20 positions available
+**Total Jobs**: 22 positions available
 
 ---
 
@@ -245,6 +265,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 03, 2026 at 00:00 UTC_
+_Last updated: December 04, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
