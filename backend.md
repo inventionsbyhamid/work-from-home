@@ -358,32 +358,10 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 35. Lead Engineer, Frontier Traders at Solana
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-engineer-frontier-traders-solana)
 
 ---
 
-### 36. Backend Engineer, Source Code: Repository Services (Ruby) Remote at GitLab
-
-💰 **Salary**: $115,200-$194,400 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/backend-engineer-source-code-repository-servicesremote-gitlab)
-
----
-
-
----
-
-**Total Jobs**: 36 positions available
+**Total Jobs**: 34 positions available
 
 ---
 
@@ -411,6 +389,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 03, 2026 at 00:00 UTC_
+_Last updated: December 04, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
