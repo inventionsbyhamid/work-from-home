@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Compliance Head of Business Advisory at Binance
+### 1. Commercial Counsel - SaaS Contracts at Supabase
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Legal
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/commercial-counsel-saas-contracts-supabase)
+
+---
+
+### 2. Compliance Head of Business Advisory at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 2. Binance Accelerator Program - Monitorship at Binance
+### 3. Binance Accelerator Program - Monitorship at Binance
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +38,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 3. People Benefits & Compliance Analyst at Applaudo
+### 4. People Benefits & Compliance Analyst at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +48,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 4. Senior Contracts Manager at Supabase
+### 5. Senior Contracts Manager at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -51,7 +61,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-**Total Jobs**: 4 positions available
+**Total Jobs**: 5 positions available
 
 ---
 
@@ -79,6 +89,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 03, 2026 at 00:00 UTC_
+_Last updated: December 04, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
