@@ -8,7 +8,37 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Performance Marketing Manager at Chess
+### 1. Growth Marketing Manager at LiveKit
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/growth-marketing-manager-livekit)
+
+---
+
+### 2. Product Marketing Manager, MySQL at Percona
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-marketing-manager-mysql-percona)
+
+---
+
+### 3. Product Marketing Manager, MongoDB at Percona
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-marketing-manager-mongodb-percona)
+
+---
+
+### 4. Senior Performance Marketing Manager at Chess
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +48,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 2. Binance Accelerator Program - Marketing (South East Asia) at Binance
+### 5. Binance Accelerator Program - Marketing (South East Asia) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +58,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 3. Advertising Marketing Designer at Winona
+### 6. Advertising Marketing Designer at Winona
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +68,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 4. Staff Developer Advocate, Content at LiveKit
+### 7. Staff Developer Advocate, Content at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +78,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 5. Art Manager, Creative Services at Yodo1
+### 8. Art Manager, Creative Services at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +88,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 6. Paid Media Specialist at Kinsta
+### 9. Paid Media Specialist at Kinsta
 
 🌍 **Location**: Worldwide
 
@@ -68,7 +98,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 7. Email Designer at Winona
+### 10. Email Designer at Winona
 
 🌍 **Location**: Worldwide
 
@@ -78,7 +108,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 8. Influencer and Media Manager at Yodo1
+### 11. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -88,7 +118,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 9. Demand Generation Lead at Applaudo
+### 12. Demand Generation Lead at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -98,7 +128,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 10. Senior Product Marketing Manager at Uscreen
+### 13. Senior Product Marketing Manager at Uscreen
 
 🌍 **Location**: Worldwide
 
@@ -108,7 +138,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 11. Lifecycle QA Specialist (Email and SMS) at Winona
+### 14. Lifecycle QA Specialist (Email and SMS) at Winona
 
 🌍 **Location**: Worldwide
 
@@ -118,7 +148,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 12. AI Native Head of Growth at Paradox
+### 15. AI Native Head of Growth at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -128,7 +158,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 13. Senior Performance Marketing Strategist at Superside
+### 16. Senior Performance Marketing Strategist at Superside
 
 🌍 **Location**: Worldwide
 
@@ -138,7 +168,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 14. AI-Native Creative Director, Brand and Content at Paradox
+### 17. AI-Native Creative Director, Brand and Content at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -148,7 +178,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 15. Senior Product Marketing Manager, Scaling Creators at Kit
+### 18. Senior Product Marketing Manager, Scaling Creators at Kit
 
 💰 **Salary**: $166,000 USD
 
@@ -160,7 +190,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 16. Developer Community and Events Lead at Supabase
+### 19. Developer Community and Events Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -170,7 +200,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 17. Go To Market Strategic Planning Lead at Supabase
+### 20. Go To Market Strategic Planning Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -180,7 +210,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 18. Marketing Operations Manager (Fixed Term) at SafetyWing
+### 21. Marketing Operations Manager (Fixed Term) at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -190,7 +220,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 19. Partner Program Lead (U.S.) Marketing at beehiiv
+### 22. Partner Program Lead (U.S.) Marketing at beehiiv
 
 💰 **Salary**: $130,000-$215,000 USD
 
@@ -202,7 +232,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 20. Senior Developer Relations Leader for Supabase at Supabase
+### 23. Senior Developer Relations Leader for Supabase at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -212,7 +242,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 21. Growth Copywriter at Winona
+### 24. Growth Copywriter at Winona
 
 🌍 **Location**: Worldwide
 
@@ -222,22 +252,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 22. Senior Performance Marketing Manager at Fingerprint
-
-💰 **Salary**: $148,000-$200,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-performance-marketing-manager-fingerprint)
 
 ---
 
-
----
-
-**Total Jobs**: 22 positions available
+**Total Jobs**: 24 positions available
 
 ---
 
@@ -265,6 +283,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 04, 2026 at 00:00 UTC_
+_Last updated: December 05, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
