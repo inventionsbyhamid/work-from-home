@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Frontend** from the past 30 days. 
 
 ## Available Positions (Last 30 Days)
 
-### 1. Frontend Software Engineer at Airbnb
+### 1. TypeScript Engineer, JS Agent at Fingerprint
+
+💰 **Salary**: $130,000-$180,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Frontend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/typescript-engineer-js-agent-fingerprint)
+
+---
+
+### 2. Frontend Software Engineer at Airbnb
 
 🌍 **Location**: Worldwide
 
@@ -21,7 +33,7 @@ Latest **100% remote** job opportunities in **Frontend** from the past 30 days. 
 
 ---
 
-**Total Jobs**: 1 positions available
+**Total Jobs**: 2 positions available
 
 ---
 
@@ -49,6 +61,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 04, 2026 at 00:00 UTC_
+_Last updated: December 05, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
