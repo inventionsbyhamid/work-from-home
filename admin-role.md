@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Internal IT Manager at Clutch
+### 1. People Operations Specialist at Sourcegraph
+
+💰 **Salary**: $42,000-$140,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Admin
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/people-operations-specialist-sourcegraph)
+
+---
+
+### 2. Internal IT Manager at Clutch
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-### 2. People Benefits & Compliance Analyst at Applaudo
+### 3. People Benefits & Compliance Analyst at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +40,7 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-### 3. IT Coordinator at Circle
+### 4. IT Coordinator at Circle
 
 💰 **Salary**: $85,000 USD
 
@@ -40,7 +52,7 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-### 4. Maintenance Technician at Dandy
+### 5. Maintenance Technician at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +62,7 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-### 5. Operations Analyst, Market Data at Alpaca
+### 6. Operations Analyst, Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +72,7 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-### 6. Social Support Specialist I Remote at Coinbase
+### 7. Social Support Specialist I Remote at Coinbase
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +82,7 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-### 7. Senior Accountant North America - Remote at Alpaca
+### 8. Senior Accountant North America - Remote at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -83,7 +95,7 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-**Total Jobs**: 7 positions available
+**Total Jobs**: 8 positions available
 
 ---
 
@@ -111,6 +123,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 04, 2026 at 00:00 UTC_
+_Last updated: December 05, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
