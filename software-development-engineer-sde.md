@@ -8,7 +8,61 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ## Available Positions (Last 30 Days)
 
-### 1. Software Engineer, Pipelines at Supabase
+### 1. Engineer AI/ML at Empower
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineer-ai-ml-empower)
+
+---
+
+### 2. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
+
+💰 **Salary**: $212,000-$290,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-engineering-dedicated-infrastructure-platforms-gitlab)
+
+---
+
+### 3. Security Detection and Response Lead at Supabase
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/security-detection-and-response-lead-supabase)
+
+---
+
+### 4. TypeScript Engineer, JS Agent at Fingerprint
+
+💰 **Salary**: $130,000-$180,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/typescript-engineer-js-agent-fingerprint)
+
+---
+
+### 5. Senior Backend Engineer at Raya
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-backend-engineer-remote-raya)
+
+---
+
+### 6. Software Engineer, Pipelines at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +72,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 2. Engineering Manager, Americas at Customer.io
+### 7. Engineering Manager, Americas at Customer.io
 
 💰 **Salary**: $185,000-$215,000 USD
 
@@ -30,7 +84,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 3. Staff Developer Advocate, Content at LiveKit
+### 8. Staff Developer Advocate, Content at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +94,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 4. Senior Infrastructure Engineer at LiveKit
+### 9. Senior Infrastructure Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +104,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 5. Staff Software Engineer, Backend at Customer.io
+### 10. Staff Software Engineer, Backend at Customer.io
 
 💰 **Salary**: $200,000-$240,000 USD
 
@@ -62,7 +116,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 6. Engineering Manager Expression of Interest at GitLab
+### 11. Engineering Manager Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -72,7 +126,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 7. Engineering Productivity Engineer at Supabase
+### 12. Engineering Productivity Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -82,7 +136,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 8. Senior Full Stack Software Engineer II, Agentic Apps at Kit
+### 13. Senior Full Stack Software Engineer II, Agentic Apps at Kit
 
 💰 **Salary**: $186,000 USD
 
@@ -94,7 +148,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 9. Backend Software Engineer, Interfaces at Supabase
+### 14. Backend Software Engineer, Interfaces at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -104,7 +158,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 10. Java Engineer at Applaudo
+### 15. Java Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -114,7 +168,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 11. Integration Architect at Applaudo
+### 16. Integration Architect at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -124,7 +178,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 12. Software Engineer, Postgres Tooling at Supabase
+### 17. Software Engineer, Postgres Tooling at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -134,7 +188,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 13. Multigres Deployment Engineer at Supabase
+### 18. Multigres Deployment Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -144,7 +198,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 14. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
+### 19. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -154,7 +208,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 15. Senior iOS Engineer, Foundations at Raya
+### 20. Senior iOS Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -164,7 +218,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 16. Senior iOS Engineer at Raya
+### 21. Senior iOS Engineer at Raya
 
 🌍 **Location**: Worldwide
 
@@ -174,7 +228,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 17. Growth Engineer (Global) at beehiiv
+### 22. Growth Engineer (Global) at beehiiv
 
 💰 **Salary**: $145,000-$165,000 USD
 
@@ -186,7 +240,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 18. Product Builder, IDP and RPA at Camunda
+### 23. Product Builder, IDP and RPA at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -196,7 +250,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 19. Software Engineer, AI Tooling at Supabase
+### 24. Software Engineer, AI Tooling at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -206,7 +260,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 20. Senior Full Stack Engineer, iOS and Backend at Raya
+### 25. Senior Full Stack Engineer, iOS and Backend at Raya
 
 🌍 **Location**: Worldwide
 
@@ -216,7 +270,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 21. Senior Automation Engineer at CloudLinux
+### 26. Senior Automation Engineer at CloudLinux
 
 🌍 **Location**: Worldwide
 
@@ -226,7 +280,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 22. Group Product Manager, Customer Engagement & Experience at Coinbase
+### 27. Group Product Manager, Customer Engagement & Experience at Coinbase
 
 💰 **Salary**: $243,865-$286,900 USD
 
@@ -238,7 +292,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 23. Technical Enablement Engineer at LiveKit
+### 28. Technical Enablement Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -248,7 +302,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 24. Technical Support at Binance
+### 29. Technical Support at Binance
 
 🌍 **Location**: Worldwide
 
@@ -258,7 +312,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 25. Frontend Software Engineer at Airbnb
+### 30. Frontend Software Engineer at Airbnb
 
 🌍 **Location**: Worldwide
 
@@ -268,7 +322,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 26. Staff GTM Systems Engineer at LiveKit
+### 31. Staff GTM Systems Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -278,7 +332,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 27. Engineering Manager, Recommender Systems at Raya at Raya
+### 32. Engineering Manager, Recommender Systems at Raya at Raya
 
 🌍 **Location**: Worldwide
 
@@ -288,7 +342,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 28. Global Talent Network Application at Binance
+### 33. Global Talent Network Application at Binance
 
 🌍 **Location**: Worldwide
 
@@ -298,7 +352,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 29. Senior Developer Relations Leader for Supabase at Supabase
+### 34. Senior Developer Relations Leader for Supabase at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -308,22 +362,10 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 30. Staff Software Engineer, Guest & Host at Airbnb
-
-💰 **Salary**: $212,000-$265,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/staff-software-engineer-guest-host-airbnb)
 
 ---
 
-
----
-
-**Total Jobs**: 30 positions available
+**Total Jobs**: 34 positions available
 
 ---
 
@@ -351,6 +393,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 04, 2026 at 00:01 UTC_
+_Last updated: December 05, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
