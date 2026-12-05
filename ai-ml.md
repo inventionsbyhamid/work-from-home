@@ -8,7 +8,29 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Macro Research Analyst at Binance
+### 1. Engineer AI/ML at Empower
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: AI/ML
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineer-ai-ml-empower)
+
+---
+
+### 2. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
+
+💰 **Salary**: $212,000-$290,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: AI/ML
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-engineering-dedicated-infrastructure-platforms-gitlab)
+
+---
+
+### 3. Macro Research Analyst at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +40,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 2. Internal IT Manager at Clutch
+### 4. Internal IT Manager at Clutch
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +50,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 3. Senior Full Stack Software Engineer II, Agentic Apps at Kit
+### 5. Senior Full Stack Software Engineer II, Agentic Apps at Kit
 
 💰 **Salary**: $186,000 USD
 
@@ -40,7 +62,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 4. AI Native Chief of Staff to CEO at Paradox
+### 6. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +72,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 5. Senior Software Engineer at Applaudo
+### 7. Senior Software Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +82,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 6. AI Engineer at Applaudo
+### 8. AI Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +92,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 7. Senior Server Engineer, Foundations at Raya
+### 9. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +102,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 8. AI Forward Deployed Engineer at Camunda
+### 10. AI Forward Deployed Engineer at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +112,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 9. Senior Server Engineer, Foundations at Raya
+### 11. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +122,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 10. Head of Research, Crypto Data at CoinMarketCap
+### 12. Head of Research, Crypto Data at CoinMarketCap
 
 🌍 **Location**: Worldwide
 
@@ -110,7 +132,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 11. AI Engineer at Awesome Motive
+### 13. AI Engineer at Awesome Motive
 
 🌍 **Location**: Worldwide
 
@@ -120,7 +142,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 12. Product Builder, IDP and RPA at Camunda
+### 14. Product Builder, IDP and RPA at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -130,7 +152,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 13. Software Engineer, AI Tooling at Supabase
+### 15. Software Engineer, AI Tooling at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -140,7 +162,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 14. Senior Analytics Engineer at Kit
+### 16. Senior Analytics Engineer at Kit
 
 💰 **Salary**: $172,000 USD
 
@@ -155,7 +177,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-**Total Jobs**: 14 positions available
+**Total Jobs**: 16 positions available
 
 ---
 
@@ -183,6 +205,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 04, 2026 at 00:00 UTC_
+_Last updated: December 05, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
