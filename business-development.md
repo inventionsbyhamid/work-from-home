@@ -168,32 +168,10 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 17. Global Talent Network Application at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-talent-network-application-binance)
 
 ---
 
-### 18. Partner Program Lead (U.S.) Marketing at beehiiv
-
-💰 **Salary**: $130,000-$215,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/partner-program-leadmarketing-beehiiv)
-
----
-
-
----
-
-**Total Jobs**: 18 positions available
+**Total Jobs**: 16 positions available
 
 ---
 
@@ -221,6 +199,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 05, 2026 at 00:00 UTC_
+_Last updated: December 06, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
