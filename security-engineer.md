@@ -152,32 +152,10 @@ Latest **100% remote** job opportunities in **Security Engineer** from the past 
 
 ---
 
-### 15. Senior Product Manager, Risk at Coinbase
-
-💰 **Salary**: $207,485-$244,100 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-product-manager-risk-coinbase)
 
 ---
 
-### 16. Sanctions Operations Analyst (1 year contract) at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/sanctions-operations-analyst-binance)
-
----
-
-
----
-
-**Total Jobs**: 16 positions available
+**Total Jobs**: 14 positions available
 
 ---
 
@@ -205,6 +183,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 05, 2026 at 00:01 UTC_
+_Last updated: December 06, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
