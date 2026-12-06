@@ -232,30 +232,10 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 22. Sanctions Operations Analyst (1 year contract) at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/sanctions-operations-analyst-binance)
 
 ---
 
-### 23. Senior Accountant North America - Remote at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-accountant-north-america-alpaca)
-
----
-
-
----
-
-**Total Jobs**: 23 positions available
+**Total Jobs**: 21 positions available
 
 ---
 
@@ -283,6 +263,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 05, 2026 at 00:00 UTC_
+_Last updated: December 06, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
