@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ## Available Positions (Last 30 Days)
 
-### 1. Global Settlements Associate 1 at Alpaca
+### 1. Solutions Architect at GitLab
+
+💰 **Salary**: $113,000-$191,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Support
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/solutions-architect-gitlab)
+
+---
+
+### 2. Global Settlements Associate 1 at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 2. Remote Patient Care Representative at Winona
+### 3. Remote Patient Care Representative at Winona
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +40,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 3. IT Coordinator at Circle
+### 4. IT Coordinator at Circle
 
 💰 **Salary**: $85,000 USD
 
@@ -40,7 +52,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 4. Support Engineer at Kinsta
+### 5. Support Engineer at Kinsta
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +62,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 5. Technical Account Manager for Supabase at Supabase
+### 6. Technical Account Manager for Supabase at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +72,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 6. Technical Support at Binance
+### 7. Technical Support at Binance
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +82,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 7. Social Support Specialist I Remote at Coinbase
+### 8. Social Support Specialist I Remote at Coinbase
 
 🌍 **Location**: Worldwide
 
@@ -83,7 +95,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-**Total Jobs**: 7 positions available
+**Total Jobs**: 8 positions available
 
 ---
 
@@ -111,6 +123,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 05, 2026 at 00:00 UTC_
+_Last updated: December 06, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
