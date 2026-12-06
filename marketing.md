@@ -220,42 +220,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 22. Partner Program Lead (U.S.) Marketing at beehiiv
-
-💰 **Salary**: $130,000-$215,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/partner-program-leadmarketing-beehiiv)
 
 ---
 
-### 23. Senior Developer Relations Leader for Supabase at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-developer-relations-leader-for-supabase-supabase)
-
----
-
-### 24. Growth Copywriter at Winona
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/growth-copywriter-winona)
-
----
-
-
----
-
-**Total Jobs**: 24 positions available
+**Total Jobs**: 21 positions available
 
 ---
 
@@ -283,6 +251,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 05, 2026 at 00:00 UTC_
+_Last updated: December 06, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
