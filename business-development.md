@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ## Available Positions (Last 30 Days)
 
-### 1. Inside Account Executive at Dandy
+### 1. Product Manager - Market Data at Alpaca
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-manager-market-data-alpaca)
+
+---
+
+### 2. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 2. Senior Business Development Executive, Web3 Security at Nethermind
+### 3. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +38,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 3. Revenue Operations Manager at Canonical
+### 4. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +48,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 4. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 5. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +58,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 5. Head of Mergers and Acquisitions at Supabase
+### 6. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +68,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 6. AI Native Chief of Staff to CEO at Paradox
+### 7. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -68,7 +78,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 7. Business Development, VIP Acquisition Lead at Phantom
+### 8. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -78,7 +88,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 8. Influencer and Media Manager at Yodo1
+### 9. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -88,7 +98,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 9. VIP & Institutional Sales Australia at Binance
+### 10. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -98,7 +108,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 10. Enterprise Sales Development Representative at LiveKit
+### 11. Enterprise Sales Development Representative at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -108,7 +118,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 11. Senior Game Scout at Yodo1
+### 12. Senior Game Scout at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -118,7 +128,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 12. Earn Operations Specialist (Onchain Direction) at Binance
+### 13. Earn Operations Specialist (Onchain Direction) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -128,7 +138,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 13. Developer Community and Events Lead at Supabase
+### 14. Developer Community and Events Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -138,7 +148,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 14. Head of Ecosystem at Supabase
+### 15. Head of Ecosystem at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -148,23 +158,13 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 15. Go To Market Strategic Planning Lead at Supabase
+### 16. Go To Market Strategic Planning Lead at Supabase
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Business Development
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/go-to-market-strategic-planning-lead-supabase)
-
----
-
-### 16. Global Partner for B2B Insurance Sales at SafetyWing at SafetyWing
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-partner-for-b2b-insurance-sales-at-safetywing-safetywing)
 
 ---
 
@@ -199,6 +199,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 06, 2026 at 00:00 UTC_
+_Last updated: December 07, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
