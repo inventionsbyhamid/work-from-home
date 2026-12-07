@@ -21,32 +21,32 @@ Click on any category below to see all available remote positions. **All jobs ar
 - 🏠 **[AI/ML](ai-ml.md)** - 16 remote jobs available
 - 🏠 **[Admin](admin-role.md)** - 7 remote jobs available
 - 🏠 **[Android Developer](android-developer.md)** - 3 remote jobs available
-- 🏠 **[Backend](backend.md)** - 36 remote jobs available
+- 🏠 **[Backend](backend.md)** - 37 remote jobs available
 - 🏠 **[Business Development](business-development.md)** - 16 remote jobs available
 - 🏠 **[Copywriter](copywriter.md)** - 1 remote job available
 - 🏠 **[Customer Success](customer-success.md)** - 2 remote jobs available
 - 🏠 **[Customer Support](customer-support.md)** - 8 remote jobs available
-- 🏠 **[Data Analyst](data-analyst.md)** - 13 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 22 remote jobs available
-- 🏠 **[Engineering Manager](engineering-manager.md)** - 15 remote jobs available
+- 🏠 **[Data Analyst](data-analyst.md)** - 14 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 21 remote jobs available
+- 🏠 **[Engineering Manager](engineering-manager.md)** - 14 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 3 remote jobs available
-- 🏠 **[Finance](finance.md)** - 21 remote jobs available
-- 🏠 **[Frontend](frontend.md)** - 2 remote jobs available
-- 🏠 **[Fullstack](fullstack.md)** - 13 remote jobs available
+- 🏠 **[Finance](finance.md)** - 20 remote jobs available
+- 🏠 **[Frontend](frontend.md)** - 3 remote jobs available
+- 🏠 **[Fullstack](fullstack.md)** - 14 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 3 remote jobs available
-- 🏠 **[HR](hr.md)** - 7 remote jobs available
+- 🏠 **[HR](hr.md)** - 6 remote jobs available
 - 🏠 **[Intern](intern.md)** - 3 remote jobs available
 - 🏠 **[Legal](legal.md)** - 6 remote jobs available
-- 🏠 **[Marketing](marketing.md)** - 21 remote jobs available
+- 🏠 **[Marketing](marketing.md)** - 22 remote jobs available
 - 🏠 **[Product Designer](product-designer.md)** - 2 remote jobs available
-- 🏠 **[Product Manager](product-manager.md)** - 14 remote jobs available
+- 🏠 **[Product Manager](product-manager.md)** - 15 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 5 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 3 remote jobs available
 - 🏠 **[Research](research.md)** - 8 remote jobs available
-- 🏠 **[Sales](sales.md)** - 15 remote jobs available
+- 🏠 **[Sales](sales.md)** - 14 remote jobs available
 - 🏠 **[Security Engineer](security-engineer.md)** - 14 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 2 remote jobs available
-- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 33 remote jobs available
+- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 32 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 3 remote jobs available
 - 🏠 **[Video Editor](video-editor.md)** - 1 remote job available
 
@@ -57,7 +57,47 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Senior Manager Software Engineering at Empower
+### 1. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-software-engineer-new-markets-eu-remote-eu-uk-alpaca)
+
+---
+
+### 2. Product Manager - Market Data at Alpaca
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Product Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-manager-market-data-alpaca)
+
+---
+
+### 3. Senior Frontend Developer at Coalition Technologies
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Frontend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-frontend-developer-coalition-technologies)
+
+---
+
+### 4. Architect, Data Architecture at Empower
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Backend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/architect-data-architecture-empower)
+
+---
+
+### 5. Senior Manager Software Engineering at Empower
 
 💰 **Salary**: $127,900-$185,500 USD
 
@@ -69,7 +109,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 2. Senior Software Engineer (Security) at Wikimedia
+### 6. Senior Software Engineer (Security) at Wikimedia
 
 💰 **Salary**: $116,633-$170,765 USD
 
@@ -81,7 +121,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 3. Software Engineer, Observability and Logging at Supabase
+### 7. Software Engineer, Observability and Logging at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -91,7 +131,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 4. Strategy & Operations Intern at SafetyWing
+### 8. Strategy & Operations Intern at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -101,7 +141,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 5. Solutions Architect at GitLab
+### 9. Solutions Architect at GitLab
 
 💰 **Salary**: $113,000-$191,000 USD
 
@@ -113,7 +153,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 6. Engineer AI/ML at Empower
+### 10. Engineer AI/ML at Empower
 
 🌍 **Location**: Worldwide
 
@@ -123,7 +163,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 7. Engineering Manager, Production Engineering - Observability at GitLab
+### 11. Engineering Manager, Production Engineering - Observability at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -133,7 +173,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 8. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
+### 12. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
 
 💰 **Salary**: $212,000-$290,000 USD
 
@@ -145,7 +185,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 9. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
+### 13. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -155,7 +195,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 10. Growth Marketing Manager at LiveKit
+### 14. Growth Marketing Manager at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -165,7 +205,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 11. Product Marketing Manager, MySQL at Percona
+### 15. Product Marketing Manager, MySQL at Percona
 
 🌍 **Location**: Worldwide
 
@@ -175,7 +215,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 12. Product Marketing Manager, MongoDB at Percona
+### 16. Product Marketing Manager, MongoDB at Percona
 
 🌍 **Location**: Worldwide
 
@@ -185,7 +225,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 13. Security Detection and Response Lead at Supabase
+### 17. Security Detection and Response Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -195,7 +235,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 14. TypeScript Engineer, JS Agent at Fingerprint
+### 18. TypeScript Engineer, JS Agent at Fingerprint
 
 💰 **Salary**: $130,000-$180,000 USD
 
@@ -207,7 +247,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 15. Legal Operations Specialist at Supabase
+### 19. Legal Operations Specialist at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -217,55 +257,13 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 16. Senior Backend Engineer at Raya
+### 20. Senior Backend Engineer at Raya
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Backend
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-backend-engineer-remote-raya)
-
----
-
-### 17. People Operations Specialist at Sourcegraph
-
-💰 **Salary**: $42,000-$140,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: HR
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/people-operations-specialist-sourcegraph)
-
----
-
-### 18. Senior Performance Marketing Manager at Chess
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-performance-marketing-manager-remote-chess)
-
----
-
-### 19. Binance Accelerator Program - Marketing (South East Asia) at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/binance-accelerator-program-marketing-binance)
-
----
-
-### 20. Advertising Marketing Designer at Winona
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Graphic Design
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/advertising-marketing-designer-winona)
 
 ---
 
@@ -295,6 +293,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 06, 2026 at 00:00 UTC_
+_Last updated: December 07, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
