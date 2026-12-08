@@ -8,7 +8,31 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ## Available Positions (Last 30 Days)
 
-### 1. Product Manager - Market Data at Alpaca
+### 1. Senior Product Manager, Future Experience & Prototyping at Empower
+
+💰 **Salary**: $116,300-$168,650 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-product-manager-future-experience-prototyping-empower)
+
+---
+
+### 2. Account Executive (U.S.) Sales at beehiiv
+
+💰 **Salary**: $90,000-$180,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/account-executivesales-beehiiv)
+
+---
+
+### 3. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +42,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 2. Growth Marketing Manager at LiveKit
+### 4. Growth Marketing Manager at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +52,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 3. Product Marketing Manager, MySQL at Percona
+### 5. Product Marketing Manager, MySQL at Percona
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +62,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 4. Product Marketing Manager, MongoDB at Percona
+### 6. Product Marketing Manager, MongoDB at Percona
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +72,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 5. Senior Performance Marketing Manager at Chess
+### 7. Senior Performance Marketing Manager at Chess
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +82,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 6. Binance Accelerator Program - Marketing (South East Asia) at Binance
+### 8. Binance Accelerator Program - Marketing (South East Asia) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -68,7 +92,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 7. Advertising Marketing Designer at Winona
+### 9. Advertising Marketing Designer at Winona
 
 🌍 **Location**: Worldwide
 
@@ -78,7 +102,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 8. Staff Developer Advocate, Content at LiveKit
+### 10. Staff Developer Advocate, Content at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -88,7 +112,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 9. Art Manager, Creative Services at Yodo1
+### 11. Art Manager, Creative Services at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -98,7 +122,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 10. Paid Media Specialist at Kinsta
+### 12. Paid Media Specialist at Kinsta
 
 🌍 **Location**: Worldwide
 
@@ -108,7 +132,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 11. Email Designer at Winona
+### 13. Email Designer at Winona
 
 🌍 **Location**: Worldwide
 
@@ -118,7 +142,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 12. Influencer and Media Manager at Yodo1
+### 14. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -128,7 +152,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 13. Demand Generation Lead at Applaudo
+### 15. Demand Generation Lead at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -138,7 +162,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 14. Senior Product Marketing Manager at Uscreen
+### 16. Senior Product Marketing Manager at Uscreen
 
 🌍 **Location**: Worldwide
 
@@ -148,7 +172,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 15. Lifecycle QA Specialist (Email and SMS) at Winona
+### 17. Lifecycle QA Specialist (Email and SMS) at Winona
 
 🌍 **Location**: Worldwide
 
@@ -158,7 +182,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 16. AI Native Head of Growth at Paradox
+### 18. AI Native Head of Growth at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -168,7 +192,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 17. Senior Performance Marketing Strategist at Superside
+### 19. Senior Performance Marketing Strategist at Superside
 
 🌍 **Location**: Worldwide
 
@@ -178,7 +202,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 18. AI-Native Creative Director, Brand and Content at Paradox
+### 20. AI-Native Creative Director, Brand and Content at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -188,7 +212,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 19. Senior Product Marketing Manager, Scaling Creators at Kit
+### 21. Senior Product Marketing Manager, Scaling Creators at Kit
 
 💰 **Salary**: $166,000 USD
 
@@ -200,33 +224,13 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 20. Developer Community and Events Lead at Supabase
+### 22. Developer Community and Events Lead at Supabase
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Marketing
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/developer-community-and-events-lead-supabase)
-
----
-
-### 21. Go To Market Strategic Planning Lead at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/go-to-market-strategic-planning-lead-supabase)
-
----
-
-### 22. Marketing Operations Manager (Fixed Term) at SafetyWing
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/marketing-operations-manager-safetywing)
 
 ---
 
@@ -261,6 +265,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 07, 2026 at 00:00 UTC_
+_Last updated: December 08, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
