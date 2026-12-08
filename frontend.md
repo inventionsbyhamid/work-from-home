@@ -30,20 +30,10 @@ Latest **100% remote** job opportunities in **Frontend** from the past 30 days. 
 
 ---
 
-### 3. Frontend Software Engineer at Airbnb
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Frontend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/frontend-software-engineer-airbnb)
 
 ---
 
-
----
-
-**Total Jobs**: 3 positions available
+**Total Jobs**: 2 positions available
 
 ---
 
@@ -71,6 +61,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 07, 2026 at 00:00 UTC_
+_Last updated: December 08, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
