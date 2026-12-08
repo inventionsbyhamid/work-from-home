@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ## Available Positions (Last 30 Days)
 
-### 1. Product Manager - Market Data at Alpaca
+### 1. Account Executive (U.S.) Sales at beehiiv
+
+💰 **Salary**: $90,000-$180,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/account-executivesales-beehiiv)
+
+---
+
+### 2. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 2. Inside Account Executive at Dandy
+### 3. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +40,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 3. Senior Business Development Executive, Web3 Security at Nethermind
+### 4. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +50,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 4. Revenue Operations Manager at Canonical
+### 5. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +60,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 5. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 6. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +70,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 6. Head of Mergers and Acquisitions at Supabase
+### 7. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -68,7 +80,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 7. AI Native Chief of Staff to CEO at Paradox
+### 8. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -78,7 +90,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 8. Business Development, VIP Acquisition Lead at Phantom
+### 9. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -88,7 +100,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 9. Influencer and Media Manager at Yodo1
+### 10. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -98,7 +110,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 10. VIP & Institutional Sales Australia at Binance
+### 11. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -108,7 +120,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 11. Enterprise Sales Development Representative at LiveKit
+### 12. Enterprise Sales Development Representative at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -118,7 +130,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 12. Senior Game Scout at Yodo1
+### 13. Senior Game Scout at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -128,7 +140,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 13. Earn Operations Specialist (Onchain Direction) at Binance
+### 14. Earn Operations Specialist (Onchain Direction) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -138,7 +150,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 14. Developer Community and Events Lead at Supabase
+### 15. Developer Community and Events Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -148,23 +160,13 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 15. Head of Ecosystem at Supabase
+### 16. Head of Ecosystem at Supabase
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Business Development
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-ecosystem-supabase)
-
----
-
-### 16. Go To Market Strategic Planning Lead at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/go-to-market-strategic-planning-lead-supabase)
 
 ---
 
@@ -199,6 +201,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 07, 2026 at 00:00 UTC_
+_Last updated: December 08, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
