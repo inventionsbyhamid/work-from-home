@@ -62,40 +62,10 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 6. Technical Account Manager for Supabase at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Customer Support
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/technical-account-manager-for-supabase-supabase)
 
 ---
 
-### 7. Technical Support at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Customer Support
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/technical-support-binance)
-
----
-
-### 8. Social Support Specialist I Remote at Coinbase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Customer Support
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/social-support-specialist-i-remote-coinbase)
-
----
-
-
----
-
-**Total Jobs**: 8 positions available
+**Total Jobs**: 5 positions available
 
 ---
 
@@ -123,6 +93,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 07, 2026 at 00:00 UTC_
+_Last updated: December 08, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
