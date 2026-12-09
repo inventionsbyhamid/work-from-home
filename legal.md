@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Legal Operations Specialist at Supabase
+### 1. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Legal
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-internal-auditor-qa-methodology-and-reporting-lead-binance)
+
+---
+
+### 2. Legal Operations Specialist at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 2. Commercial Counsel - SaaS Contracts at Supabase
+### 3. Commercial Counsel - SaaS Contracts at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +38,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 3. Compliance Head of Business Advisory at Binance
+### 4. Compliance Head of Business Advisory at Binance
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +48,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 4. Binance Accelerator Program - Monitorship at Binance
+### 5. Binance Accelerator Program - Monitorship at Binance
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +58,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 5. People Benefits & Compliance Analyst at Applaudo
+### 6. People Benefits & Compliance Analyst at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +68,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-### 6. Senior Contracts Manager at Supabase
+### 7. Senior Contracts Manager at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -71,7 +81,7 @@ Latest **100% remote** job opportunities in **Legal** from the past 30 days. All
 
 ---
 
-**Total Jobs**: 6 positions available
+**Total Jobs**: 7 positions available
 
 ---
 
@@ -99,6 +109,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 08, 2026 at 00:00 UTC_
+_Last updated: December 09, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
