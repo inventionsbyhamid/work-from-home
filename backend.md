@@ -8,7 +8,29 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Security Architect - SPIFFE / SPIRE at Binance
+### 1. Site Reliability Engineer at Sourcegraph
+
+💰 **Salary**: $111,000-$148,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Backend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/site-reliability-engineer-sourcegraph)
+
+---
+
+### 2. Senior Backend Engineer, Places at Raya
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Backend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-backend-engineer-places-raya)
+
+---
+
+### 3. Senior Security Architect - SPIFFE / SPIRE at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +40,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 2. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
+### 4. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +50,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 3. Architect, Data Architecture at Empower
+### 5. Architect, Data Architecture at Empower
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +60,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 4. Software Engineer, Observability and Logging at Supabase
+### 6. Software Engineer, Observability and Logging at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +70,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 5. TypeScript Engineer, JS Agent at Fingerprint
+### 7. TypeScript Engineer, JS Agent at Fingerprint
 
 💰 **Salary**: $130,000-$180,000 USD
 
@@ -60,7 +82,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 6. Senior Backend Engineer at Raya
+### 8. Senior Backend Engineer at Raya
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +92,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 7. Software Engineer, Pipelines at Supabase
+### 9. Software Engineer, Pipelines at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +102,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 8. Senior Data Engineer at Binance
+### 10. Senior Data Engineer at Binance
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +112,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 9. Senior Infrastructure Engineer at LiveKit
+### 11. Senior Infrastructure Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +122,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 10. Staff Software Engineer, Backend at Customer.io
+### 12. Staff Software Engineer, Backend at Customer.io
 
 💰 **Salary**: $200,000-$240,000 USD
 
@@ -112,7 +134,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 11. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
+### 13. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -122,7 +144,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 12. Backend Software Engineer, Interfaces at Supabase
+### 14. Backend Software Engineer, Interfaces at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -132,7 +154,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 13. Senior Software Engineer at Applaudo
+### 15. Senior Software Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -142,7 +164,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 14. Java Engineer at Applaudo
+### 16. Java Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -152,7 +174,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 15. Azure Data Engineer (Data Platform & Analytics) at Applaudo
+### 17. Azure Data Engineer (Data Platform & Analytics) at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -162,7 +184,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 16. GitHub Migration Specialist at Applaudo
+### 18. GitHub Migration Specialist at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -172,7 +194,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 17. AI Engineer at Applaudo
+### 19. AI Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -182,7 +204,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 18. Senior Server Engineer, Foundations at Raya
+### 20. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -192,7 +214,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 19. Senior Sales Engineer - Benelux at Camunda
+### 21. Senior Sales Engineer - Benelux at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -202,7 +224,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 20. Senior Storage Platform Engineer at Supabase
+### 22. Senior Storage Platform Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -212,7 +234,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 21. Software Engineer, Postgres Tooling at Supabase
+### 23. Software Engineer, Postgres Tooling at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -222,7 +244,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 22. Multigres Deployment Engineer at Supabase
+### 24. Multigres Deployment Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -232,7 +254,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 23. Senior Implementation Engineer at Clutch
+### 25. Senior Implementation Engineer at Clutch
 
 🌍 **Location**: Worldwide
 
@@ -242,7 +264,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 24. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
+### 26. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -252,7 +274,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 25. Senior iOS Engineer, Foundations at Raya
+### 27. Senior iOS Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -262,7 +284,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 26. AI Forward Deployed Engineer at Camunda
+### 28. AI Forward Deployed Engineer at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -272,7 +294,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 27. Senior Server Engineer, Foundations at Raya
+### 29. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -282,7 +304,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 28. Senior Software Engineer, Full Stack (iOS & Backend) at Raya
+### 30. Senior Software Engineer, Full Stack (iOS & Backend) at Raya
 
 🌍 **Location**: Worldwide
 
@@ -292,7 +314,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 29. AI Engineer at Awesome Motive
+### 31. AI Engineer at Awesome Motive
 
 🌍 **Location**: Worldwide
 
@@ -302,7 +324,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 30. Engineering Manager, Realtime at Supabase
+### 32. Engineering Manager, Realtime at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -312,7 +334,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 31. Lead Security Engineer at Buffer
+### 33. Lead Security Engineer at Buffer
 
 💰 **Salary**: $171,100-$222,880 USD
 
@@ -324,7 +346,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 32. Software Engineer, AI Tooling at Supabase
+### 34. Software Engineer, AI Tooling at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -334,7 +356,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 33. Cloud Engineer at Chess
+### 35. Cloud Engineer at Chess
 
 🌍 **Location**: Worldwide
 
@@ -344,7 +366,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 34. Senior Full Stack Engineer, iOS and Backend at Raya
+### 36. Senior Full Stack Engineer, iOS and Backend at Raya
 
 🌍 **Location**: Worldwide
 
@@ -354,7 +376,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 35. Senior Automation Engineer at CloudLinux
+### 37. Senior Automation Engineer at CloudLinux
 
 🌍 **Location**: Worldwide
 
@@ -364,7 +386,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 36. Data Engineer (Global) at beehiiv
+### 38. Data Engineer (Global) at beehiiv
 
 💰 **Salary**: $160,000-$220,000 USD
 
@@ -376,7 +398,7 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 37. Lead Engineer, Member Growth at Circle
+### 39. Lead Engineer, Member Growth at Circle
 
 💰 **Salary**: $162,000 USD
 
@@ -388,20 +410,10 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 38. Senior Backend Engineer, Cloud Cost & Capacity at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-backend-engineer-cloud-cost-capacity-gitlab)
 
 ---
 
-
----
-
-**Total Jobs**: 38 positions available
+**Total Jobs**: 39 positions available
 
 ---
 
@@ -429,6 +441,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 08, 2026 at 00:00 UTC_
+_Last updated: December 09, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
