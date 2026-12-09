@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
+### 1. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Finance
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-internal-auditor-qa-methodology-and-reporting-lead-binance)
+
+---
+
+### 2. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 2. Director, GTM Finance Americas at Customer.io
+### 3. Director, GTM Finance Americas at Customer.io
 
 💰 **Salary**: $200,000-$260,000 USD
 
@@ -30,7 +40,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 3. Compliance Head of Business Advisory at Binance
+### 4. Compliance Head of Business Advisory at Binance
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +50,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 4. Global Controller Americas at Customer.io
+### 5. Global Controller Americas at Customer.io
 
 💰 **Salary**: $250,000-$280,000 USD
 
@@ -52,7 +62,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 5. Accounting Manager at Customer.io
+### 6. Accounting Manager at Customer.io
 
 💰 **Salary**: $105,000-$122,000 USD
 
@@ -64,7 +74,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 6. Revenue Operations Manager at Canonical
+### 7. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -74,7 +84,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 7. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 8. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -84,7 +94,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 8. Head of Mergers and Acquisitions at Supabase
+### 9. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -94,7 +104,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 9. Head of Strategic Finance at SafetyWing
+### 10. Head of Strategic Finance at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -104,7 +114,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 10. Macro Research Analyst at Binance
+### 11. Macro Research Analyst at Binance
 
 🌍 **Location**: Worldwide
 
@@ -114,7 +124,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 11. Junior Market Analyst at MEYA HOLDINGS LTD
+### 12. Junior Market Analyst at MEYA HOLDINGS LTD
 
 🌍 **Location**: Worldwide
 
@@ -124,7 +134,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 12. Global Settlements Associate 1 at Alpaca
+### 13. Global Settlements Associate 1 at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -134,7 +144,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 13. Financial Data Manager at Counterpart
+### 14. Financial Data Manager at Counterpart
 
 💰 **Salary**: $150,000-$180,000 USD
 
@@ -146,7 +156,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 14. VIP & Institutional Sales Australia at Binance
+### 15. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -156,7 +166,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 15. Procurement Lead at Supabase
+### 16. Procurement Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -166,7 +176,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 16. Operations Analyst, Market Data at Alpaca
+### 17. Operations Analyst, Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -176,7 +186,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 17. Junior Crypto Market Analyst at Hillside Piers Ltd
+### 18. Junior Crypto Market Analyst at Hillside Piers Ltd
 
 🌍 **Location**: Worldwide
 
@@ -186,7 +196,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 18. Senior Accountant at Counterpart
+### 19. Senior Accountant at Counterpart
 
 💰 **Salary**: $110,000-$130,000 USD
 
@@ -198,7 +208,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 19. Senior Manager, Total Rewards at Camunda
+### 20. Senior Manager, Total Rewards at Camunda
 
 💰 **Salary**: $183,000-$295,100 USD
 
@@ -213,7 +223,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-**Total Jobs**: 19 positions available
+**Total Jobs**: 20 positions available
 
 ---
 
@@ -241,6 +251,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 08, 2026 at 00:00 UTC_
+_Last updated: December 09, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
