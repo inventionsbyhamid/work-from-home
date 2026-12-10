@@ -386,34 +386,10 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 38. Data Engineer (Global) at beehiiv
-
-💰 **Salary**: $160,000-$220,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/data-engineer-beehiiv)
 
 ---
 
-### 39. Lead Engineer, Member Growth at Circle
-
-💰 **Salary**: $162,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-engineer-member-growth-circle)
-
----
-
-
----
-
-**Total Jobs**: 39 positions available
+**Total Jobs**: 37 positions available
 
 ---
 
@@ -441,6 +417,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 09, 2026 at 00:00 UTC_
+_Last updated: December 10, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
