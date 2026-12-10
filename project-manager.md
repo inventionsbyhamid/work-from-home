@@ -8,7 +8,27 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Product Manager, Future Experience & Prototyping at Empower
+### 1. Indie Game Producer, PC and Console at Yodo1
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Project Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/indie-game-producer-pc-and-console-yodo1)
+
+---
+
+### 2. GRC Manager at Offchain Labs
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Project Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/grc-manager-offchain-labs)
+
+---
+
+### 3. Senior Product Manager, Future Experience & Prototyping at Empower
 
 💰 **Salary**: $116,300-$168,650 USD
 
@@ -20,7 +40,7 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ---
 
-### 2. Service Delivery Manager at Applaudo
+### 4. Service Delivery Manager at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -30,7 +50,7 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ---
 
-### 3. Merchandise Operations Manager at Chess
+### 5. Merchandise Operations Manager at Chess
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +60,7 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ---
 
-### 4. Financial Data Manager at Counterpart
+### 6. Financial Data Manager at Counterpart
 
 💰 **Salary**: $150,000-$180,000 USD
 
@@ -55,7 +75,7 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ---
 
-**Total Jobs**: 4 positions available
+**Total Jobs**: 6 positions available
 
 ---
 
@@ -83,6 +103,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 09, 2026 at 00:00 UTC_
+_Last updated: December 10, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
