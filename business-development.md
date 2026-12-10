@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ## Available Positions (Last 30 Days)
 
-### 1. Account Executive (U.S.) Sales at beehiiv
+### 1. Tokenization Solutions Architect at OpenZeppelin
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/tokenization-solutions-architect-openzeppelin)
+
+---
+
+### 2. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -20,7 +30,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 2. Product Manager - Market Data at Alpaca
+### 3. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -30,7 +40,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 3. Inside Account Executive at Dandy
+### 4. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +50,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 4. Senior Business Development Executive, Web3 Security at Nethermind
+### 5. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +60,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 5. Revenue Operations Manager at Canonical
+### 6. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +70,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 6. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 7. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +80,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 7. Head of Mergers and Acquisitions at Supabase
+### 8. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +90,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 8. AI Native Chief of Staff to CEO at Paradox
+### 9. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +100,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 9. Business Development, VIP Acquisition Lead at Phantom
+### 10. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +110,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 10. Influencer and Media Manager at Yodo1
+### 11. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -110,7 +120,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 11. VIP & Institutional Sales Australia at Binance
+### 12. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -120,7 +130,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 12. Enterprise Sales Development Representative at LiveKit
+### 13. Enterprise Sales Development Representative at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -130,7 +140,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 13. Senior Game Scout at Yodo1
+### 14. Senior Game Scout at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -140,7 +150,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 14. Earn Operations Specialist (Onchain Direction) at Binance
+### 15. Earn Operations Specialist (Onchain Direction) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -150,7 +160,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 15. Developer Community and Events Lead at Supabase
+### 16. Developer Community and Events Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -160,7 +170,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 16. Head of Ecosystem at Supabase
+### 17. Head of Ecosystem at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -173,7 +183,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-**Total Jobs**: 16 positions available
+**Total Jobs**: 17 positions available
 
 ---
 
@@ -201,6 +211,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 09, 2026 at 00:00 UTC_
+_Last updated: December 10, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
