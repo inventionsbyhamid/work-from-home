@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ## Available Positions (Last 30 Days)
 
-### 1. Architect, Data Architecture at Empower
+### 1. Senior Finance Engineer at Camunda
+
+💰 **Salary**: $137,000-$220,900 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Data Analyst
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-finance-engineer-camunda)
+
+---
+
+### 2. Architect, Data Architecture at Empower
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 2. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
+### 3. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +40,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 3. Senior Data Engineer at Binance
+### 4. Senior Data Engineer at Binance
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +50,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 4. Junior Market Analyst at MEYA HOLDINGS LTD
+### 5. Junior Market Analyst at MEYA HOLDINGS LTD
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +60,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 5. Azure Data Engineer (Data Platform & Analytics) at Applaudo
+### 6. Azure Data Engineer (Data Platform & Analytics) at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +70,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 6. Senior Customer Intelligence Manager at Camunda
+### 7. Senior Customer Intelligence Manager at Camunda
 
 💰 **Salary**: $126,000-$203,100 USD
 
@@ -70,7 +82,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 7. Financial Data Manager at Counterpart
+### 8. Financial Data Manager at Counterpart
 
 💰 **Salary**: $150,000-$180,000 USD
 
@@ -82,7 +94,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 8. Head of Research, Crypto Data at CoinMarketCap
+### 9. Head of Research, Crypto Data at CoinMarketCap
 
 🌍 **Location**: Worldwide
 
@@ -92,7 +104,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 9. Risk Control Analyst, ATO & Risk Strategy at Binance
+### 10. Risk Control Analyst, ATO & Risk Strategy at Binance
 
 🌍 **Location**: Worldwide
 
@@ -102,7 +114,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 10. Operations Analyst, Market Data at Alpaca
+### 11. Operations Analyst, Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -112,7 +124,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 11. Junior Crypto Market Analyst at Hillside Piers Ltd
+### 12. Junior Crypto Market Analyst at Hillside Piers Ltd
 
 🌍 **Location**: Worldwide
 
@@ -122,7 +134,7 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 12. Senior Analytics Engineer at Kit
+### 13. Senior Analytics Engineer at Kit
 
 💰 **Salary**: $172,000 USD
 
@@ -131,18 +143,6 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 📍 **Category**: Data Analyst
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-analytics-engineer-kit)
-
----
-
-### 13. Data Engineer (Global) at beehiiv
-
-💰 **Salary**: $160,000-$220,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Data Analyst
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/data-engineer-beehiiv)
 
 ---
 
@@ -177,6 +177,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 09, 2026 at 00:00 UTC_
+_Last updated: December 10, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
