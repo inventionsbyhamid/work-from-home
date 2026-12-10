@@ -18,35 +18,35 @@ We aggregate and curate remote job listings from top companies across the globe.
 
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
-- 🏠 **[AI/ML](ai-ml.md)** - 16 remote jobs available
+- 🏠 **[AI/ML](ai-ml.md)** - 18 remote jobs available
 - 🏠 **[Admin](admin-role.md)** - 6 remote jobs available
 - 🏠 **[Android Developer](android-developer.md)** - 3 remote jobs available
-- 🏠 **[Backend](backend.md)** - 39 remote jobs available
-- 🏠 **[Business Development](business-development.md)** - 16 remote jobs available
+- 🏠 **[Backend](backend.md)** - 37 remote jobs available
+- 🏠 **[Business Development](business-development.md)** - 17 remote jobs available
 - 🏠 **[Copywriter](copywriter.md)** - 1 remote job available
 - 🏠 **[Customer Success](customer-success.md)** - 2 remote jobs available
 - 🏠 **[Customer Support](customer-support.md)** - 5 remote jobs available
 - 🏠 **[Data Analyst](data-analyst.md)** - 13 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 20 remote jobs available
-- 🏠 **[Engineering Manager](engineering-manager.md)** - 12 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 19 remote jobs available
+- 🏠 **[Engineering Manager](engineering-manager.md)** - 11 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 3 remote jobs available
-- 🏠 **[Finance](finance.md)** - 20 remote jobs available
+- 🏠 **[Finance](finance.md)** - 21 remote jobs available
 - 🏠 **[Frontend](frontend.md)** - 2 remote jobs available
 - 🏠 **[Fullstack](fullstack.md)** - 14 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 3 remote jobs available
 - 🏠 **[HR](hr.md)** - 5 remote jobs available
 - 🏠 **[Intern](intern.md)** - 3 remote jobs available
 - 🏠 **[Legal](legal.md)** - 7 remote jobs available
-- 🏠 **[Marketing](marketing.md)** - 23 remote jobs available
+- 🏠 **[Marketing](marketing.md)** - 24 remote jobs available
 - 🏠 **[Product Designer](product-designer.md)** - 1 remote job available
-- 🏠 **[Product Manager](product-manager.md)** - 15 remote jobs available
-- 🏠 **[Project Manager](project-manager.md)** - 4 remote jobs available
+- 🏠 **[Product Manager](product-manager.md)** - 16 remote jobs available
+- 🏠 **[Project Manager](project-manager.md)** - 6 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 3 remote jobs available
 - 🏠 **[Research](research.md)** - 9 remote jobs available
-- 🏠 **[Sales](sales.md)** - 14 remote jobs available
-- 🏠 **[Security Engineer](security-engineer.md)** - 14 remote jobs available
+- 🏠 **[Sales](sales.md)** - 15 remote jobs available
+- 🏠 **[Security Engineer](security-engineer.md)** - 16 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 2 remote jobs available
-- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 29 remote jobs available
+- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 30 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 3 remote jobs available
 - 🏠 **[Video Editor](video-editor.md)** - 1 remote job available
 
@@ -57,7 +57,83 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
+### 1. Software Developer (Full-Stack Java/Angular) at Applaudo
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Fullstack
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/software-developer-applaudo)
+
+---
+
+### 2. Enterprise Account Executive III - NA at Camunda
+
+💰 **Salary**: $281,300-$453,500 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/enterprise-account-executive-iii-na-remote-camunda)
+
+---
+
+### 3. Indie Game Producer, PC and Console at Yodo1
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Project Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/indie-game-producer-pc-and-console-yodo1)
+
+---
+
+### 4. GRC Manager at Offchain Labs
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Security Engineer
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/grc-manager-offchain-labs)
+
+---
+
+### 5. Tokenization Solutions Architect at OpenZeppelin
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Security Engineer
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/tokenization-solutions-architect-openzeppelin)
+
+---
+
+### 6. Brand Marketing Manager at Kit
+
+💰 **Salary**: $116,000+ USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/brand-marketing-manager-kit)
+
+---
+
+### 7. Senior Finance Engineer at Camunda
+
+💰 **Salary**: $137,000-$220,900 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Finance
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-finance-engineer-camunda)
+
+---
+
+### 8. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
 
 🌍 **Location**: Worldwide
 
@@ -67,7 +143,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 2. Site Reliability Engineer at Sourcegraph
+### 9. Site Reliability Engineer at Sourcegraph
 
 💰 **Salary**: $111,000-$148,000 USD
 
@@ -79,7 +155,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 3. Lifecycle Marketing Manager at Kindred
+### 10. Lifecycle Marketing Manager at Kindred
 
 🌍 **Location**: Worldwide
 
@@ -89,7 +165,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 4. Enterprise Account Executive at Fingerprint
+### 11. Enterprise Account Executive at Fingerprint
 
 💰 **Salary**: $125,000-$150,000 USD
 
@@ -101,7 +177,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 5. Senior Backend Engineer, Places at Raya
+### 12. Senior Backend Engineer, Places at Raya
 
 🌍 **Location**: Worldwide
 
@@ -111,7 +187,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 6. Senior Product Manager, Future Experience & Prototyping at Empower
+### 13. Senior Product Manager, Future Experience & Prototyping at Empower
 
 💰 **Salary**: $116,300-$168,650 USD
 
@@ -123,7 +199,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 7. Senior Software Engineer at Coalition Technologies
+### 14. Senior Software Engineer at Coalition Technologies
 
 🌍 **Location**: Worldwide
 
@@ -133,7 +209,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 8. Account Executive (U.S.) Sales at beehiiv
+### 15. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -145,7 +221,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 9. Senior Backend Engineer at Raya
+### 16. Senior Backend Engineer at Raya
 
 🌍 **Location**: Worldwide
 
@@ -155,7 +231,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 10. Senior Security Architect - SPIFFE / SPIRE at Binance
+### 17. Senior Security Architect - SPIFFE / SPIRE at Binance
 
 🌍 **Location**: Worldwide
 
@@ -165,7 +241,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 11. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
+### 18. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -175,7 +251,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 12. Product Manager - Market Data at Alpaca
+### 19. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -185,89 +261,13 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 13. Senior Frontend Developer at Coalition Technologies
+### 20. Senior Frontend Developer at Coalition Technologies
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Frontend
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-frontend-developer-coalition-technologies)
-
----
-
-### 14. Architect, Data Architecture at Empower
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/architect-data-architecture-empower)
-
----
-
-### 15. Senior Manager Software Engineering at Empower
-
-💰 **Salary**: $127,900-$185,500 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-manager-software-engineering-empower)
-
----
-
-### 16. Senior Software Engineer (Security) at Wikimedia
-
-💰 **Salary**: $116,633-$170,765 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: General
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-software-engineer-wikimedia)
-
----
-
-### 17. Software Engineer, Observability and Logging at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/software-engineer-observability-and-logging-supabase)
-
----
-
-### 18. Strategy & Operations Intern at SafetyWing
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Intern
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/strategy-operations-intern-safetywing)
-
----
-
-### 19. Solutions Architect at GitLab
-
-💰 **Salary**: $113,000-$191,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/solutions-architect-gitlab)
-
----
-
-### 20. Engineer AI/ML at Empower
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: AI/ML
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineer-ai-ml-empower)
 
 ---
 
@@ -297,6 +297,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 09, 2026 at 00:00 UTC_
+_Last updated: December 10, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
