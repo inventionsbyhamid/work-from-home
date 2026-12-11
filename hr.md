@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ## Available Positions (Last 30 Days)
 
-### 1. People Operations Specialist at Sourcegraph
+### 1. Talent Operations Coordinator at Supabase
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: HR
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/talent-operations-coordinator-supabase)
+
+---
+
+### 2. People Operations Specialist at Sourcegraph
 
 💰 **Salary**: $42,000-$140,000 USD
 
@@ -20,7 +30,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 2. Recruiter, R&D (APJ) at GitLab
+### 3. Recruiter, R&D (APJ) at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -30,7 +40,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 3. Senior People Business Partner, GTM at LiveKit
+### 4. Senior People Business Partner, GTM at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -40,25 +50,13 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 4. People Benefits & Compliance Analyst at Applaudo
+### 5. People Benefits & Compliance Analyst at Applaudo
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: HR
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/people-benefits-compliance-analyst-applaudo)
-
----
-
-### 5. Senior Manager, Total Rewards at Camunda
-
-💰 **Salary**: $183,000-$295,100 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: HR
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-manager-total-rewards-camunda)
 
 ---
 
@@ -93,6 +91,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 10, 2026 at 00:00 UTC_
+_Last updated: December 11, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
