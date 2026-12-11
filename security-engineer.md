@@ -162,20 +162,10 @@ Latest **100% remote** job opportunities in **Security Engineer** from the past 
 
 ---
 
-### 16. IT and Security Support Analyst at OpenZeppelin
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/it-and-security-support-analyst-openzeppelin)
 
 ---
 
-
----
-
-**Total Jobs**: 16 positions available
+**Total Jobs**: 15 positions available
 
 ---
 
@@ -203,6 +193,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 10, 2026 at 00:01 UTC_
+_Last updated: December 11, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
