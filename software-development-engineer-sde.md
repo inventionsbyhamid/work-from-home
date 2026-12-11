@@ -302,30 +302,10 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 29. Senior Full Stack Engineer, iOS and Backend at Raya
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-full-stack-engineer-ios-and-backend-raya)
 
 ---
 
-### 30. Senior Automation Engineer at CloudLinux
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-automation-engineer-remote-cloudlinux)
-
----
-
-
----
-
-**Total Jobs**: 30 positions available
+**Total Jobs**: 28 positions available
 
 ---
 
@@ -353,6 +333,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 10, 2026 at 00:01 UTC_
+_Last updated: December 11, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
