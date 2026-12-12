@@ -160,40 +160,10 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 16. Earn Operations Specialist (Onchain Direction) at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/earn-operations-specialist-binance)
 
 ---
 
-### 17. Developer Community and Events Lead at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/developer-community-and-events-lead-supabase)
-
----
-
-### 18. Head of Ecosystem at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-ecosystem-supabase)
-
----
-
-
----
-
-**Total Jobs**: 18 positions available
+**Total Jobs**: 15 positions available
 
 ---
 
@@ -221,6 +191,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 11, 2026 at 00:00 UTC_
+_Last updated: December 12, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
