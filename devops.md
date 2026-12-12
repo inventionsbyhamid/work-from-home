@@ -180,32 +180,10 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 18. Lead Security Engineer at Buffer
-
-💰 **Salary**: $171,100-$222,880 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-security-engineer-buffer)
 
 ---
 
-### 19. Cloud Engineer at Chess
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/cloud-engineer-chess)
-
----
-
-
----
-
-**Total Jobs**: 19 positions available
+**Total Jobs**: 17 positions available
 
 ---
 
@@ -233,6 +211,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 11, 2026 at 00:00 UTC_
+_Last updated: December 12, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
