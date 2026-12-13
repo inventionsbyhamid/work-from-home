@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ## Available Positions (Last 30 Days)
 
-### 1. Indie Game Producer, PC and Console at Yodo1
+### 1. Senior Affiliates & Referral Operations (APAC Based) at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Product Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-affiliates-referral-operations-binance)
+
+---
+
+### 2. Indie Game Producer, PC and Console at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 2. Senior Product Manager, Future Experience & Prototyping at Empower
+### 3. Senior Product Manager, Future Experience & Prototyping at Empower
 
 💰 **Salary**: $116,300-$168,650 USD
 
@@ -30,7 +40,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 3. Product Manager - Market Data at Alpaca
+### 4. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +50,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 4. Growth Marketing Manager at LiveKit
+### 5. Growth Marketing Manager at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +60,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 5. Product Marketing Manager, MySQL at Percona
+### 6. Product Marketing Manager, MySQL at Percona
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +70,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 6. Product Marketing Manager, MongoDB at Percona
+### 7. Product Marketing Manager, MongoDB at Percona
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +80,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 7. Senior Product Manager, Workflows at Customer.io
+### 8. Senior Product Manager, Workflows at Customer.io
 
 💰 **Salary**: $170,000-$240,000 USD
 
@@ -82,7 +92,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 8. Senior Customer Intelligence Manager at Camunda
+### 9. Senior Customer Intelligence Manager at Camunda
 
 💰 **Salary**: $126,000-$203,100 USD
 
@@ -94,7 +104,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 9. Customer Onboarding Operations Manager at Dandy
+### 10. Customer Onboarding Operations Manager at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -104,7 +114,7 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 10. Senior Product Marketing Manager at Uscreen
+### 11. Senior Product Marketing Manager at Uscreen
 
 🌍 **Location**: Worldwide
 
@@ -114,25 +124,13 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 11. Head of Product, AdTech at Yodo1
+### 12. Head of Product, AdTech at Yodo1
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Product Manager
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-product-adtech-yodo1)
-
----
-
-### 12. Senior Product Marketing Manager, Scaling Creators at Kit
-
-💰 **Salary**: $166,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-product-marketing-manager-scaling-creators-kit)
 
 ---
 
@@ -167,6 +165,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 12, 2026 at 00:00 UTC_
+_Last updated: December 13, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
