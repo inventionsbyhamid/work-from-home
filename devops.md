@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Software Engineer, Agent Infrastructure at Coalesce
+### 1. Senior DevOps Engineer at SafetyWing
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: DevOps
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-devops-engineer-safetywing)
+
+---
+
+### 2. Senior Software Engineer, Agent Infrastructure at Coalesce
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 2. Site Reliability Engineer at Sourcegraph
+### 3. Site Reliability Engineer at Sourcegraph
 
 💰 **Salary**: $111,000-$148,000 USD
 
@@ -30,7 +40,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 3. Senior Security Architect - SPIFFE / SPIRE at Binance
+### 4. Senior Security Architect - SPIFFE / SPIRE at Binance
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +50,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 4. Software Engineer, Observability and Logging at Supabase
+### 5. Software Engineer, Observability and Logging at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +60,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 5. Engineering Manager, Production Engineering - Observability at GitLab
+### 6. Engineering Manager, Production Engineering - Observability at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +70,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 6. Security Detection and Response Lead at Supabase
+### 7. Security Detection and Response Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +80,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 7. Senior Security Operations Engineer at Lido
+### 8. Senior Security Operations Engineer at Lido
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +90,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 8. Software Engineer, Pipelines at Supabase
+### 9. Software Engineer, Pipelines at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +100,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 9. Senior Infrastructure Engineer at LiveKit
+### 10. Senior Infrastructure Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +110,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 10. Engineering Productivity Engineer at Supabase
+### 11. Engineering Productivity Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -110,7 +120,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 11. GitHub Migration Specialist at Applaudo
+### 12. GitHub Migration Specialist at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -120,7 +130,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 12. Senior Server Engineer, Foundations at Raya
+### 13. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -130,7 +140,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 13. Senior Storage Platform Engineer at Supabase
+### 14. Senior Storage Platform Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -140,7 +150,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 14. Multigres Deployment Engineer at Supabase
+### 15. Multigres Deployment Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -150,7 +160,7 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 15. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
+### 16. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -160,23 +170,13 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 16. Senior Server Engineer, Foundations at Raya
+### 17. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: DevOps
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-server-engineer-foundations-raya)
-
----
-
-### 17. Engineering Manager, Realtime at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-realtime-supabase)
 
 ---
 
@@ -211,6 +211,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 12, 2026 at 00:00 UTC_
+_Last updated: December 13, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
