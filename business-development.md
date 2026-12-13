@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ## Available Positions (Last 30 Days)
 
-### 1. Partnerships Inbound Specialist at SafetyWing
+### 1. Senior Affiliates & Referral Operations (APAC Based) at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-affiliates-referral-operations-binance)
+
+---
+
+### 2. Partnerships Inbound Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 2. Tokenization Solutions Architect at OpenZeppelin
+### 3. Tokenization Solutions Architect at OpenZeppelin
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +38,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 3. Account Executive (U.S.) Sales at beehiiv
+### 4. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -40,7 +50,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 4. Product Manager - Market Data at Alpaca
+### 5. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +60,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 5. Inside Account Executive at Dandy
+### 6. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +70,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 6. Senior Business Development Executive, Web3 Security at Nethermind
+### 7. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +80,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 7. Revenue Operations Manager at Canonical
+### 8. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +90,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 8. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 9. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +100,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 9. Head of Mergers and Acquisitions at Supabase
+### 10. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +110,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 10. AI Native Chief of Staff to CEO at Paradox
+### 11. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -110,7 +120,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 11. Business Development, VIP Acquisition Lead at Phantom
+### 12. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -120,7 +130,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 12. Influencer and Media Manager at Yodo1
+### 13. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -130,7 +140,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 13. VIP & Institutional Sales Australia at Binance
+### 14. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -140,7 +150,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 14. Enterprise Sales Development Representative at LiveKit
+### 15. Enterprise Sales Development Representative at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -150,7 +160,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 15. Senior Game Scout at Yodo1
+### 16. Senior Game Scout at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -163,7 +173,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-**Total Jobs**: 15 positions available
+**Total Jobs**: 16 positions available
 
 ---
 
@@ -191,6 +201,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 12, 2026 at 00:00 UTC_
+_Last updated: December 13, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
