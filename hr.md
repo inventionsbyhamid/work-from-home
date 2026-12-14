@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ## Available Positions (Last 30 Days)
 
-### 1. Talent Operations Coordinator at Supabase
+### 1. HR Generalist (People Partner) at Dandy
+
+💰 **Salary**: $91,200-$114,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: HR
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/hr-generalist-dandy)
+
+---
+
+### 2. Talent Operations Coordinator at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 2. People Operations Specialist at Sourcegraph
+### 3. People Operations Specialist at Sourcegraph
 
 💰 **Salary**: $42,000-$140,000 USD
 
@@ -30,7 +42,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 3. Recruiter, R&D (APJ) at GitLab
+### 4. Recruiter, R&D (APJ) at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +52,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 4. Senior People Business Partner, GTM at LiveKit
+### 5. Senior People Business Partner, GTM at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +62,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 5. People Benefits & Compliance Analyst at Applaudo
+### 6. People Benefits & Compliance Analyst at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -63,7 +75,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-**Total Jobs**: 5 positions available
+**Total Jobs**: 6 positions available
 
 ---
 
@@ -91,6 +103,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 13, 2026 at 00:00 UTC_
+_Last updated: December 14, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
