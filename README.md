@@ -19,22 +19,22 @@ We aggregate and curate remote job listings from top companies across the globe.
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
 - 🏠 **[AI/ML](ai-ml.md)** - 16 remote jobs available
-- 🏠 **[Admin](admin-role.md)** - 6 remote jobs available
+- 🏠 **[Admin](admin-role.md)** - 4 remote jobs available
 - 🏠 **[Android Developer](android-developer.md)** - 3 remote jobs available
 - 🏠 **[Backend](backend.md)** - 36 remote jobs available
-- 🏠 **[Business Development](business-development.md)** - 16 remote jobs available
+- 🏠 **[Business Development](business-development.md)** - 15 remote jobs available
 - 🏠 **[Copywriter](copywriter.md)** - 2 remote jobs available
 - 🏠 **[Customer Success](customer-success.md)** - 2 remote jobs available
-- 🏠 **[Customer Support](customer-support.md)** - 8 remote jobs available
-- 🏠 **[Data Analyst](data-analyst.md)** - 11 remote jobs available
+- 🏠 **[Customer Support](customer-support.md)** - 7 remote jobs available
+- 🏠 **[Data Analyst](data-analyst.md)** - 10 remote jobs available
 - 🏠 **[DevOps](devops.md)** - 17 remote jobs available
 - 🏠 **[Engineering Manager](engineering-manager.md)** - 8 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 3 remote jobs available
-- 🏠 **[Finance](finance.md)** - 18 remote jobs available
+- 🏠 **[Finance](finance.md)** - 16 remote jobs available
 - 🏠 **[Frontend](frontend.md)** - 2 remote jobs available
 - 🏠 **[Fullstack](fullstack.md)** - 13 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 3 remote jobs available
-- 🏠 **[HR](hr.md)** - 5 remote jobs available
+- 🏠 **[HR](hr.md)** - 6 remote jobs available
 - 🏠 **[Intern](intern.md)** - 3 remote jobs available
 - 🏠 **[Legal](legal.md)** - 6 remote jobs available
 - 🏠 **[Marketing](marketing.md)** - 27 remote jobs available
@@ -43,7 +43,7 @@ Click on any category below to see all available remote positions. **All jobs ar
 - 🏠 **[Project Manager](project-manager.md)** - 6 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 3 remote jobs available
 - 🏠 **[Research](research.md)** - 7 remote jobs available
-- 🏠 **[Sales](sales.md)** - 15 remote jobs available
+- 🏠 **[Sales](sales.md)** - 16 remote jobs available
 - 🏠 **[Security Engineer](security-engineer.md)** - 14 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 2 remote jobs available
 - 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 28 remote jobs available
@@ -57,7 +57,31 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Senior DevOps Engineer at SafetyWing
+### 1. HR Generalist (People Partner) at Dandy
+
+💰 **Salary**: $91,200-$114,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: HR
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/hr-generalist-dandy)
+
+---
+
+### 2. Corporate Account Executive III - France at Camunda
+
+💰 **Salary**: $137,400-$227,300 EUR
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/corporate-account-executive-iii-france-camunda)
+
+---
+
+### 3. Senior DevOps Engineer at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -67,7 +91,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 2. Senior Affiliates & Referral Operations (APAC Based) at Binance
+### 4. Senior Affiliates & Referral Operations (APAC Based) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -77,7 +101,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 3. Developer Success Engineer at Clerk
+### 5. Developer Success Engineer at Clerk
 
 🌍 **Location**: Worldwide
 
@@ -87,7 +111,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 4. Software Engineer, ChessKid at Chess.com at Chess
+### 6. Software Engineer, ChessKid at Chess.com at Chess
 
 🌍 **Location**: Worldwide
 
@@ -97,7 +121,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 5. Director of Marketing at Counterpart
+### 7. Director of Marketing at Counterpart
 
 💰 **Salary**: $200,000-$250,000 USD
 
@@ -109,7 +133,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 6. Senior Backend Engineer, Places at Raya
+### 8. Senior Backend Engineer, Places at Raya
 
 🌍 **Location**: Worldwide
 
@@ -119,7 +143,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 7. Customer Marketing Lead at LiveKit
+### 9. Customer Marketing Lead at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -129,7 +153,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 8. Software Engineer, Spark at Supabase
+### 10. Software Engineer, Spark at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -139,7 +163,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 9. Senior Smart Contract Engineer at 0x
+### 11. Senior Smart Contract Engineer at 0x
 
 💰 **Salary**: $175,000-$280,000 USD
 
@@ -151,7 +175,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 10. Freelance Customer Support Specialist at Pitch
+### 12. Freelance Customer Support Specialist at Pitch
 
 🌍 **Location**: Worldwide
 
@@ -161,7 +185,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 11. Senior Software Engineer, Agent Infrastructure at Coalesce
+### 13. Senior Software Engineer, Agent Infrastructure at Coalesce
 
 🌍 **Location**: Worldwide
 
@@ -171,7 +195,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 12. Talent Operations Coordinator at Supabase
+### 14. Talent Operations Coordinator at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -181,7 +205,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 13. Customer Care Specialist at SafetyWing
+### 15. Customer Care Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -191,7 +215,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 14. Partnerships Inbound Specialist at SafetyWing
+### 16. Partnerships Inbound Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -201,7 +225,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 15. Marketing Copywriter at SafetyWing
+### 17. Marketing Copywriter at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -211,7 +235,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 16. Software Developer (Full-Stack Java/Angular) at Applaudo
+### 18. Software Developer (Full-Stack Java/Angular) at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -221,7 +245,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 17. Enterprise Account Executive III - NA at Camunda
+### 19. Enterprise Account Executive III - NA at Camunda
 
 💰 **Salary**: $281,300-$453,500 USD
 
@@ -233,33 +257,13 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 18. Indie Game Producer, PC and Console at Yodo1
+### 20. Indie Game Producer, PC and Console at Yodo1
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Project Manager
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/indie-game-producer-pc-and-console-yodo1)
-
----
-
-### 19. GRC Manager at Offchain Labs
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/grc-manager-offchain-labs)
-
----
-
-### 20. Tokenization Solutions Architect at OpenZeppelin
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/tokenization-solutions-architect-openzeppelin)
 
 ---
 
@@ -289,6 +293,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 13, 2026 at 00:00 UTC_
+_Last updated: December 14, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
