@@ -114,20 +114,10 @@ Latest **100% remote** job opportunities in **Data Analyst** from the past 30 da
 
 ---
 
-### 11. Operations Analyst, Market Data at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Data Analyst
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/operations-analyst-market-data-alpaca)
 
 ---
 
-
----
-
-**Total Jobs**: 11 positions available
+**Total Jobs**: 10 positions available
 
 ---
 
@@ -155,6 +145,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 13, 2026 at 00:00 UTC_
+_Last updated: December 14, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
