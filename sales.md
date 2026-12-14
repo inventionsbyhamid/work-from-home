@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Enterprise Account Executive III - NA at Camunda
+### 1. Corporate Account Executive III - France at Camunda
+
+💰 **Salary**: $137,400-$227,300 EUR
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/corporate-account-executive-iii-france-camunda)
+
+---
+
+### 2. Enterprise Account Executive III - NA at Camunda
 
 💰 **Salary**: $281,300-$453,500 USD
 
@@ -20,7 +32,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 2. Enterprise Account Executive at Fingerprint
+### 3. Enterprise Account Executive at Fingerprint
 
 💰 **Salary**: $125,000-$150,000 USD
 
@@ -32,7 +44,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 3. Account Executive (U.S.) Sales at beehiiv
+### 4. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -44,7 +56,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 4. Solutions Architect at GitLab
+### 5. Solutions Architect at GitLab
 
 💰 **Salary**: $113,000-$191,000 USD
 
@@ -56,7 +68,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 5. Enterprise Account Executive III - Netherlands at Camunda
+### 6. Enterprise Account Executive III - Netherlands at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -66,7 +78,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 6. Inside Account Executive at Dandy
+### 7. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -76,7 +88,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 7. Senior Business Development Executive, Web3 Security at Nethermind
+### 8. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -86,7 +98,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 8. Sales Expression of Interest at GitLab
+### 9. Sales Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -96,7 +108,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 9. Revenue Operations Manager at Canonical
+### 10. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -106,7 +118,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 10. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 11. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -116,7 +128,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 11. Sales Engineer at Dandy
+### 12. Sales Engineer at Dandy
 
 💰 **Salary**: $84,000-$105,000 USD
 
@@ -128,7 +140,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 12. Business Development, VIP Acquisition Lead at Phantom
+### 13. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -138,7 +150,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 13. Senior Sales Engineer - Benelux at Camunda
+### 14. Senior Sales Engineer - Benelux at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -148,7 +160,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 14. VIP & Institutional Sales Australia at Binance
+### 15. VIP & Institutional Sales Australia at Binance
 
 🌍 **Location**: Worldwide
 
@@ -158,7 +170,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 15. Enterprise Sales Development Representative at LiveKit
+### 16. Enterprise Sales Development Representative at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -171,7 +183,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-**Total Jobs**: 15 positions available
+**Total Jobs**: 16 positions available
 
 ---
 
@@ -199,6 +211,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 13, 2026 at 00:01 UTC_
+_Last updated: December 14, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
