@@ -150,20 +150,10 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 15. Enterprise Sales Development Representative at LiveKit
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/enterprise-sales-development-representative-livekit)
 
 ---
 
-
----
-
-**Total Jobs**: 15 positions available
+**Total Jobs**: 14 positions available
 
 ---
 
@@ -191,6 +181,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 14, 2026 at 00:00 UTC_
+_Last updated: December 15, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
