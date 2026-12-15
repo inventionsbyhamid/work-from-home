@@ -124,20 +124,10 @@ Latest **100% remote** job opportunities in **Product Manager** from the past 30
 
 ---
 
-### 12. Head of Product, AdTech at Yodo1
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-product-adtech-yodo1)
 
 ---
 
-
----
-
-**Total Jobs**: 12 positions available
+**Total Jobs**: 11 positions available
 
 ---
 
@@ -165,6 +155,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 14, 2026 at 00:00 UTC_
+_Last updated: December 15, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
