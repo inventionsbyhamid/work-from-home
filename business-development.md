@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Affiliates & Referral Operations (APAC Based) at Binance
+### 1. Binance Accelerator Program - Creator Partnership at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/binance-accelerator-program-creator-partnership-binance)
+
+---
+
+### 2. Senior Affiliates & Referral Operations (APAC Based) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 2. Partnerships Inbound Specialist at SafetyWing
+### 3. Partnerships Inbound Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +38,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 3. Tokenization Solutions Architect at OpenZeppelin
+### 4. Tokenization Solutions Architect at OpenZeppelin
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +48,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 4. Account Executive (U.S.) Sales at beehiiv
+### 5. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -50,7 +60,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 5. Product Manager - Market Data at Alpaca
+### 6. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +70,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 6. Inside Account Executive at Dandy
+### 7. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +80,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 7. Senior Business Development Executive, Web3 Security at Nethermind
+### 8. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +90,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 8. Revenue Operations Manager at Canonical
+### 9. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +100,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 9. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 10. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -100,7 +110,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 10. Head of Mergers and Acquisitions at Supabase
+### 11. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -110,7 +120,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 11. AI Native Chief of Staff to CEO at Paradox
+### 12. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -120,7 +130,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 12. Business Development, VIP Acquisition Lead at Phantom
+### 13. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -130,23 +140,13 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 13. Influencer and Media Manager at Yodo1
+### 14. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Business Development
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/influencer-and-media-manager-yodo1)
-
----
-
-### 14. VIP & Institutional Sales Australia at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/vip-institutional-sales-australia-binance)
 
 ---
 
@@ -181,6 +181,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 16, 2026 at 00:00 UTC_
+_Last updated: December 17, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
