@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Developer Success Engineer at Clerk
+### 1. AI Internal Tools Engineer (Global) at beehiiv
+
+💰 **Salary**: $190,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: AI/ML
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ai-internal-tools-engineer-beehiiv)
+
+---
+
+### 2. Developer Success Engineer at Clerk
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 2. Senior Software Engineer, Agent Infrastructure at Coalesce
+### 3. Senior Software Engineer, Agent Infrastructure at Coalesce
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +40,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 3. Tokenization Solutions Architect at OpenZeppelin
+### 4. Tokenization Solutions Architect at OpenZeppelin
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +50,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 4. Senior Finance Engineer at Camunda
+### 5. Senior Finance Engineer at Camunda
 
 💰 **Salary**: $137,000-$220,900 USD
 
@@ -50,7 +62,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 5. Engineer AI/ML at Empower
+### 6. Engineer AI/ML at Empower
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +72,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 6. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
+### 7. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
 
 💰 **Salary**: $212,000-$290,000 USD
 
@@ -72,7 +84,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 7. Macro Research Analyst at Binance
+### 8. Macro Research Analyst at Binance
 
 🌍 **Location**: Worldwide
 
@@ -82,7 +94,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 8. Internal IT Manager at Clutch
+### 9. Internal IT Manager at Clutch
 
 🌍 **Location**: Worldwide
 
@@ -92,7 +104,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 9. Senior Full Stack Software Engineer II, Agentic Apps at Kit
+### 10. Senior Full Stack Software Engineer II, Agentic Apps at Kit
 
 💰 **Salary**: $186,000 USD
 
@@ -104,7 +116,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 10. AI Native Chief of Staff to CEO at Paradox
+### 11. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -114,7 +126,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 11. Senior Software Engineer at Applaudo
+### 12. Senior Software Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -124,7 +136,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 12. AI Engineer at Applaudo
+### 13. AI Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -134,7 +146,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 13. Senior Server Engineer, Foundations at Raya
+### 14. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -144,7 +156,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 14. AI Forward Deployed Engineer at Camunda
+### 15. AI Forward Deployed Engineer at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -154,7 +166,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 15. Senior Server Engineer, Foundations at Raya
+### 16. Senior Server Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -164,7 +176,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 16. Head of Research, Crypto Data at CoinMarketCap
+### 17. Head of Research, Crypto Data at CoinMarketCap
 
 🌍 **Location**: Worldwide
 
@@ -177,7 +189,7 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-**Total Jobs**: 16 positions available
+**Total Jobs**: 17 positions available
 
 ---
 
@@ -205,6 +217,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 16, 2026 at 00:00 UTC_
+_Last updated: December 17, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
