@@ -8,7 +8,31 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ## Available Positions (Last 30 Days)
 
-### 1. Developer Success Engineer at Clerk
+### 1. AI Internal Tools Engineer (Global) at beehiiv
+
+💰 **Salary**: $190,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Fullstack
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ai-internal-tools-engineer-beehiiv)
+
+---
+
+### 2. Lead Engineer, Growth at Circle
+
+💰 **Salary**: $162,000+ USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Fullstack
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-engineer-growth-circle)
+
+---
+
+### 3. Developer Success Engineer at Clerk
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +42,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 2. Software Engineer, ChessKid at Chess.com at Chess
+### 4. Software Engineer, ChessKid at Chess.com at Chess
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +52,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 3. Software Engineer, Spark at Supabase
+### 5. Software Engineer, Spark at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +62,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 4. Software Developer (Full-Stack Java/Angular) at Applaudo
+### 6. Software Developer (Full-Stack Java/Angular) at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +72,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 5. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
+### 7. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -58,7 +82,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 6. Senior Manager Software Engineering at Empower
+### 8. Senior Manager Software Engineering at Empower
 
 💰 **Salary**: $127,900-$185,500 USD
 
@@ -70,7 +94,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 7. Senior Full Stack Software Engineer II, Agentic Apps at Kit
+### 9. Senior Full Stack Software Engineer II, Agentic Apps at Kit
 
 💰 **Salary**: $186,000 USD
 
@@ -82,7 +106,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 8. Content Engineer, Developer Documentation at LiveKit
+### 10. Content Engineer, Developer Documentation at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -92,7 +116,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 9. Senior iOS Engineer, Core Discovery at Raya
+### 11. Senior iOS Engineer, Core Discovery at Raya
 
 🌍 **Location**: Worldwide
 
@@ -102,7 +126,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 10. Senior Implementation Engineer at Clutch
+### 12. Senior Implementation Engineer at Clutch
 
 🌍 **Location**: Worldwide
 
@@ -112,7 +136,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 11. Senior iOS Engineer, Foundations at Raya
+### 13. Senior iOS Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -122,7 +146,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-### 12. AI Forward Deployed Engineer at Camunda
+### 14. AI Forward Deployed Engineer at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -135,7 +159,7 @@ Latest **100% remote** job opportunities in **Fullstack** from the past 30 days.
 
 ---
 
-**Total Jobs**: 12 positions available
+**Total Jobs**: 14 positions available
 
 ---
 
@@ -163,6 +187,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 16, 2026 at 00:00 UTC_
+_Last updated: December 17, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
