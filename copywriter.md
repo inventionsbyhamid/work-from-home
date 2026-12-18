@@ -8,23 +8,23 @@ Latest **100% remote** job opportunities in **Copywriter** from the past 30 days
 
 ## Available Positions (Last 30 Days)
 
-### 1. Marketing Copywriter at SafetyWing
+### 1. Content Editor at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Copywriter
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/content-editor-binance)
+
+---
+
+### 2. Marketing Copywriter at SafetyWing
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Copywriter
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/marketing-copywriter-safetywing)
-
----
-
-### 2. AI-Native Creative Director, Brand and Content at Paradox
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Copywriter
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ai-native-creative-director-brand-and-content-paradox)
 
 ---
 
@@ -59,6 +59,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 17, 2026 at 00:00 UTC_
+_Last updated: December 18, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
