@@ -8,7 +8,47 @@ Latest **100% remote** job opportunities in **Research** from the past 30 days. 
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
+### 1. Experto en Psicometría y Analítica Educativa at Applaudo
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Research
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/experto-en-psicometria-y-analitica-educativa-applaudo)
+
+---
+
+### 2. Especialista Senior en Ciencia de la Lectura y Remediación Lectora at Applaudo
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Research
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/especialista-senior-en-ciencia-de-la-lectura-y-remediacion-lectora-applaudo)
+
+---
+
+### 3. Content Editor at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Research
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/content-editor-binance)
+
+---
+
+### 4. Lead Solutions Architect, Open Source at OpenZeppelin
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Research
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-solutions-architect-open-source-openzeppelin)
+
+---
+
+### 5. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +58,7 @@ Latest **100% remote** job opportunities in **Research** from the past 30 days. 
 
 ---
 
-### 2. Binance Accelerator Program - Monitorship at Binance
+### 6. Binance Accelerator Program - Monitorship at Binance
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +68,7 @@ Latest **100% remote** job opportunities in **Research** from the past 30 days. 
 
 ---
 
-### 3. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
+### 7. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +78,7 @@ Latest **100% remote** job opportunities in **Research** from the past 30 days. 
 
 ---
 
-### 4. Macro Research Analyst at Binance
+### 8. Macro Research Analyst at Binance
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +88,7 @@ Latest **100% remote** job opportunities in **Research** from the past 30 days. 
 
 ---
 
-### 5. Junior Market Analyst at MEYA HOLDINGS LTD
+### 9. Junior Market Analyst at MEYA HOLDINGS LTD
 
 🌍 **Location**: Worldwide
 
@@ -58,20 +98,10 @@ Latest **100% remote** job opportunities in **Research** from the past 30 days. 
 
 ---
 
-### 6. Head of Research, Crypto Data at CoinMarketCap
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Research
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-research-crypto-data-coinmarketcap)
 
 ---
 
-
----
-
-**Total Jobs**: 6 positions available
+**Total Jobs**: 9 positions available
 
 ---
 
@@ -99,6 +129,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 17, 2026 at 00:01 UTC_
+_Last updated: December 18, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
