@@ -8,7 +8,27 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ## Available Positions (Last 30 Days)
 
-### 1. Engineering Manager, ChessKid at Chess
+### 1. Senior Protocol Engineer, Midnight at OpenZeppelin
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-protocol-engineer-midnight-openzeppelin)
+
+---
+
+### 2. Blockchain Engineer - Smart Contracts & Backend at CoinMarketCap
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Software Development Engineer (SDE)
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/blockchain-engineer-smart-contracts-backend-coinmarketcap)
+
+---
+
+### 3. Engineering Manager, ChessKid at Chess
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +38,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 2. Senior Backend Engineer, Places at Raya
+### 4. Senior Backend Engineer, Places at Raya
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +48,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 3. Software Engineer, Spark at Supabase
+### 5. Software Engineer, Spark at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +58,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 4. Senior Smart Contract Engineer at 0x
+### 6. Senior Smart Contract Engineer at 0x
 
 💰 **Salary**: $175,000-$280,000 USD
 
@@ -50,7 +70,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 5. Software Developer (Full-Stack Java/Angular) at Applaudo
+### 7. Software Developer (Full-Stack Java/Angular) at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +80,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 6. Senior Backend Engineer at Raya
+### 8. Senior Backend Engineer at Raya
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +90,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 7. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
+### 9. Senior Software Engineer New Markets - EU Remote - EU - UK at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +100,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 8. Senior Manager Software Engineering at Empower
+### 10. Senior Manager Software Engineering at Empower
 
 💰 **Salary**: $127,900-$185,500 USD
 
@@ -92,7 +112,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 9. Engineer AI/ML at Empower
+### 11. Engineer AI/ML at Empower
 
 🌍 **Location**: Worldwide
 
@@ -102,7 +122,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 10. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
+### 12. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
 
 💰 **Salary**: $212,000-$290,000 USD
 
@@ -114,7 +134,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 11. Security Detection and Response Lead at Supabase
+### 13. Security Detection and Response Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -124,7 +144,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 12. TypeScript Engineer, JS Agent at Fingerprint
+### 14. TypeScript Engineer, JS Agent at Fingerprint
 
 💰 **Salary**: $130,000-$180,000 USD
 
@@ -136,7 +156,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 13. Senior Backend Engineer at Raya
+### 15. Senior Backend Engineer at Raya
 
 🌍 **Location**: Worldwide
 
@@ -146,7 +166,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 14. Software Engineer, Pipelines at Supabase
+### 16. Software Engineer, Pipelines at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -156,7 +176,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 15. Engineering Manager, Americas at Customer.io
+### 17. Engineering Manager, Americas at Customer.io
 
 💰 **Salary**: $185,000-$215,000 USD
 
@@ -168,7 +188,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 16. Staff Developer Advocate, Content at LiveKit
+### 18. Staff Developer Advocate, Content at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -178,7 +198,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 17. Senior Infrastructure Engineer at LiveKit
+### 19. Senior Infrastructure Engineer at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -188,7 +208,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 18. Staff Software Engineer, Backend at Customer.io
+### 20. Staff Software Engineer, Backend at Customer.io
 
 💰 **Salary**: $200,000-$240,000 USD
 
@@ -200,7 +220,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 19. Engineering Manager Expression of Interest at GitLab
+### 21. Engineering Manager Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -210,7 +230,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 20. Engineering Productivity Engineer at Supabase
+### 22. Engineering Productivity Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -220,7 +240,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 21. Senior Full Stack Software Engineer II, Agentic Apps at Kit
+### 23. Senior Full Stack Software Engineer II, Agentic Apps at Kit
 
 💰 **Salary**: $186,000 USD
 
@@ -232,7 +252,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 22. Backend Software Engineer, Interfaces at Supabase
+### 24. Backend Software Engineer, Interfaces at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -242,7 +262,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 23. Java Engineer at Applaudo
+### 25. Java Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -252,7 +272,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 24. Integration Architect at Applaudo
+### 26. Integration Architect at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -262,7 +282,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 25. Software Engineer, Postgres Tooling at Supabase
+### 27. Software Engineer, Postgres Tooling at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -272,7 +292,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 26. Multigres Deployment Engineer at Supabase
+### 28. Multigres Deployment Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -282,7 +302,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 27. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
+### 29. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -292,7 +312,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 28. Senior iOS Engineer, Foundations at Raya
+### 30. Senior iOS Engineer, Foundations at Raya
 
 🌍 **Location**: Worldwide
 
@@ -302,7 +322,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 29. Senior iOS Engineer at Raya
+### 31. Senior iOS Engineer at Raya
 
 🌍 **Location**: Worldwide
 
@@ -315,7 +335,7 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-**Total Jobs**: 29 positions available
+**Total Jobs**: 31 positions available
 
 ---
 
@@ -343,6 +363,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 17, 2026 at 00:01 UTC_
+_Last updated: December 18, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
