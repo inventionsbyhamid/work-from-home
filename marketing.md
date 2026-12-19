@@ -8,7 +8,29 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ## Available Positions (Last 30 Days)
 
-### 1. Content Editor at Binance
+### 1. Senior Events Manager at Circle
+
+💰 **Salary**: $135,000-$138,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-events-manager-circle)
+
+---
+
+### 2. Global Head of Brand Marketing at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-head-of-brand-marketing-binance)
+
+---
+
+### 3. Content Editor at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +40,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 2. Field Events and Tradeshows Manager at LiveKit
+### 4. Field Events and Tradeshows Manager at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +50,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 3. Binance Accelerator Program - Creator Partnership at Binance
+### 5. Binance Accelerator Program - Creator Partnership at Binance
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +60,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 4. Senior Affiliates & Referral Operations (APAC Based) at Binance
+### 6. Senior Affiliates & Referral Operations (APAC Based) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -48,7 +70,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 5. Director of Marketing at Counterpart
+### 7. Director of Marketing at Counterpart
 
 💰 **Salary**: $200,000-$250,000 USD
 
@@ -60,7 +82,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 6. Customer Marketing Lead at LiveKit
+### 8. Customer Marketing Lead at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +92,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 7. Partnerships Inbound Specialist at SafetyWing
+### 9. Partnerships Inbound Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -80,7 +102,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 8. Marketing Copywriter at SafetyWing
+### 10. Marketing Copywriter at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -90,7 +112,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 9. Brand Marketing Manager at Kit
+### 11. Brand Marketing Manager at Kit
 
 💰 **Salary**: $116,000+ USD
 
@@ -102,7 +124,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 10. Lifecycle Marketing Manager at Kindred
+### 12. Lifecycle Marketing Manager at Kindred
 
 🌍 **Location**: Worldwide
 
@@ -112,7 +134,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 11. Senior Product Manager, Future Experience & Prototyping at Empower
+### 13. Senior Product Manager, Future Experience & Prototyping at Empower
 
 💰 **Salary**: $116,300-$168,650 USD
 
@@ -124,7 +146,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 12. Account Executive (U.S.) Sales at beehiiv
+### 14. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -136,7 +158,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 13. Product Manager - Market Data at Alpaca
+### 15. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -146,7 +168,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 14. Growth Marketing Manager at LiveKit
+### 16. Growth Marketing Manager at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -156,7 +178,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 15. Product Marketing Manager, MySQL at Percona
+### 17. Product Marketing Manager, MySQL at Percona
 
 🌍 **Location**: Worldwide
 
@@ -166,7 +188,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 16. Product Marketing Manager, MongoDB at Percona
+### 18. Product Marketing Manager, MongoDB at Percona
 
 🌍 **Location**: Worldwide
 
@@ -176,7 +198,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 17. Senior Performance Marketing Manager at Chess
+### 19. Senior Performance Marketing Manager at Chess
 
 🌍 **Location**: Worldwide
 
@@ -186,7 +208,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 18. Binance Accelerator Program - Marketing (South East Asia) at Binance
+### 20. Binance Accelerator Program - Marketing (South East Asia) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -196,7 +218,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 19. Advertising Marketing Designer at Winona
+### 21. Advertising Marketing Designer at Winona
 
 🌍 **Location**: Worldwide
 
@@ -206,7 +228,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 20. Staff Developer Advocate, Content at LiveKit
+### 22. Staff Developer Advocate, Content at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -216,7 +238,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 21. Art Manager, Creative Services at Yodo1
+### 23. Art Manager, Creative Services at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -226,7 +248,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 22. Paid Media Specialist at Kinsta
+### 24. Paid Media Specialist at Kinsta
 
 🌍 **Location**: Worldwide
 
@@ -236,7 +258,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 23. Email Designer at Winona
+### 25. Email Designer at Winona
 
 🌍 **Location**: Worldwide
 
@@ -246,7 +268,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 24. Influencer and Media Manager at Yodo1
+### 26. Influencer and Media Manager at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -256,7 +278,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 25. Demand Generation Lead at Applaudo
+### 27. Demand Generation Lead at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -266,7 +288,7 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 26. Senior Product Marketing Manager at Uscreen
+### 28. Senior Product Marketing Manager at Uscreen
 
 🌍 **Location**: Worldwide
 
@@ -276,20 +298,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 27. Lifecycle QA Specialist (Email and SMS) at Winona
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lifecycle-qa-specialist-winona)
 
 ---
 
-
----
-
-**Total Jobs**: 27 positions available
+**Total Jobs**: 28 positions available
 
 ---
 
@@ -317,6 +329,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 18, 2026 at 00:00 UTC_
+_Last updated: December 19, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
