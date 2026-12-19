@@ -408,30 +408,10 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 40. AI Forward Deployed Engineer at Camunda
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ai-forward-deployed-engineer-camunda)
 
 ---
 
-### 41. Senior Server Engineer, Foundations at Raya
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-server-engineer-foundations-raya)
-
----
-
-
----
-
-**Total Jobs**: 41 positions available
+**Total Jobs**: 39 positions available
 
 ---
 
@@ -459,6 +439,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 18, 2026 at 00:00 UTC_
+_Last updated: December 19, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
