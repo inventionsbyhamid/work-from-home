@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Finance Engineer at Camunda
+### 1. Junior Crypto Trader at Acera
+
+💰 **Salary**: $44,000-$56,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Finance
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/junior-crypto-trader-acera)
+
+---
+
+### 2. Senior Finance Engineer at Camunda
 
 💰 **Salary**: $137,000-$220,900 USD
 
@@ -20,7 +32,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 2. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
+### 3. Senior Internal Auditor, QA, Methodology and Reporting Lead at Binance
 
 🌍 **Location**: Worldwide
 
@@ -30,7 +42,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 3. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
+### 4. Senior Risk Strategist, Market Manipulation (Trading Risk) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +52,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 4. Director, GTM Finance Americas at Customer.io
+### 5. Director, GTM Finance Americas at Customer.io
 
 💰 **Salary**: $200,000-$260,000 USD
 
@@ -52,7 +64,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 5. Compliance Head of Business Advisory at Binance
+### 6. Compliance Head of Business Advisory at Binance
 
 🌍 **Location**: Worldwide
 
@@ -62,7 +74,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 6. Global Controller Americas at Customer.io
+### 7. Global Controller Americas at Customer.io
 
 💰 **Salary**: $250,000-$280,000 USD
 
@@ -74,7 +86,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 7. Accounting Manager at Customer.io
+### 8. Accounting Manager at Customer.io
 
 💰 **Salary**: $105,000-$122,000 USD
 
@@ -86,7 +98,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 8. Revenue Operations Manager at Canonical
+### 9. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -96,7 +108,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 9. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 10. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -106,7 +118,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 10. Head of Mergers and Acquisitions at Supabase
+### 11. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -116,7 +128,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 11. Head of Strategic Finance at SafetyWing
+### 12. Head of Strategic Finance at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -126,7 +138,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 12. Macro Research Analyst at Binance
+### 13. Macro Research Analyst at Binance
 
 🌍 **Location**: Worldwide
 
@@ -136,7 +148,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 13. Junior Market Analyst at MEYA HOLDINGS LTD
+### 14. Junior Market Analyst at MEYA HOLDINGS LTD
 
 🌍 **Location**: Worldwide
 
@@ -146,7 +158,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 14. Global Settlements Associate 1 at Alpaca
+### 15. Global Settlements Associate 1 at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -156,7 +168,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 15. Financial Data Manager at Counterpart
+### 16. Financial Data Manager at Counterpart
 
 💰 **Salary**: $150,000-$180,000 USD
 
@@ -171,7 +183,7 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-**Total Jobs**: 15 positions available
+**Total Jobs**: 16 positions available
 
 ---
 
@@ -199,6 +211,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 18, 2026 at 00:00 UTC_
+_Last updated: December 19, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
