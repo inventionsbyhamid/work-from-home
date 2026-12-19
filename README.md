@@ -18,34 +18,33 @@ We aggregate and curate remote job listings from top companies across the globe.
 
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
-- 🏠 **[AI/ML](ai-ml.md)** - 17 remote jobs available
-- 🏠 **[Admin](admin-role.md)** - 4 remote jobs available
-- 🏠 **[Android Developer](android-developer.md)** - 2 remote jobs available
-- 🏠 **[Backend](backend.md)** - 41 remote jobs available
+- 🏠 **[AI/ML](ai-ml.md)** - 15 remote jobs available
+- 🏠 **[Admin](admin-role.md)** - 3 remote jobs available
+- 🏠 **[Backend](backend.md)** - 39 remote jobs available
 - 🏠 **[Business Development](business-development.md)** - 14 remote jobs available
 - 🏠 **[Copywriter](copywriter.md)** - 2 remote jobs available
 - 🏠 **[Customer Success](customer-success.md)** - 3 remote jobs available
-- 🏠 **[Customer Support](customer-support.md)** - 7 remote jobs available
+- 🏠 **[Customer Support](customer-support.md)** - 6 remote jobs available
 - 🏠 **[Data Analyst](data-analyst.md)** - 11 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 17 remote jobs available
-- 🏠 **[Engineering Manager](engineering-manager.md)** - 11 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 16 remote jobs available
+- 🏠 **[Engineering Manager](engineering-manager.md)** - 10 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 3 remote jobs available
-- 🏠 **[Finance](finance.md)** - 15 remote jobs available
+- 🏠 **[Finance](finance.md)** - 16 remote jobs available
 - 🏠 **[Frontend](frontend.md)** - 2 remote jobs available
-- 🏠 **[Fullstack](fullstack.md)** - 14 remote jobs available
+- 🏠 **[Fullstack](fullstack.md)** - 13 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 3 remote jobs available
 - 🏠 **[HR](hr.md)** - 6 remote jobs available
 - 🏠 **[Intern](intern.md)** - 3 remote jobs available
 - 🏠 **[Legal](legal.md)** - 6 remote jobs available
-- 🏠 **[Marketing](marketing.md)** - 27 remote jobs available
+- 🏠 **[Marketing](marketing.md)** - 28 remote jobs available
 - 🏠 **[Product Manager](product-manager.md)** - 13 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 6 remote jobs available
-- 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 3 remote jobs available
-- 🏠 **[Research](research.md)** - 9 remote jobs available
-- 🏠 **[Sales](sales.md)** - 14 remote jobs available
-- 🏠 **[Security Engineer](security-engineer.md)** - 16 remote jobs available
+- 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 2 remote jobs available
+- 🏠 **[Research](research.md)** - 10 remote jobs available
+- 🏠 **[Sales](sales.md)** - 15 remote jobs available
+- 🏠 **[Security Engineer](security-engineer.md)** - 17 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 1 remote job available
-- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 31 remote jobs available
+- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 30 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 3 remote jobs available
 - 🏠 **[Video Editor](video-editor.md)** - 1 remote job available
 
@@ -56,7 +55,61 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Experto en Psicometría y Analítica Educativa at Applaudo
+### 1. Senior Security Engineer at Defuse Labs
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Security Engineer
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-security-engineer-defuse-labs)
+
+---
+
+### 2. Director of SMB Sales at Uscreen
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-smb-sales-uscreen)
+
+---
+
+### 3. Junior Crypto Trader at Acera
+
+💰 **Salary**: $44,000-$56,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Finance
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/junior-crypto-trader-acera)
+
+---
+
+### 4. Senior Events Manager at Circle
+
+💰 **Salary**: $135,000-$138,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-events-manager-circle)
+
+---
+
+### 5. Global Head of Brand Marketing at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-head-of-brand-marketing-binance)
+
+---
+
+### 6. Experto en Psicometría y Analítica Educativa at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -66,7 +119,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 2. Especialista Senior en Ciencia de la Lectura y Remediación Lectora at Applaudo
+### 7. Especialista Senior en Ciencia de la Lectura y Remediación Lectora at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -76,7 +129,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 3. Content Editor at Binance
+### 8. Content Editor at Binance
 
 🌍 **Location**: Worldwide
 
@@ -86,7 +139,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 4. Director, Security Engineering at Chess
+### 9. Director, Security Engineering at Chess
 
 🌍 **Location**: Worldwide
 
@@ -96,7 +149,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 5. Field Events and Tradeshows Manager at LiveKit
+### 10. Field Events and Tradeshows Manager at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -106,7 +159,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 6. Senior Protocol Engineer, Midnight at OpenZeppelin
+### 11. Senior Protocol Engineer, Midnight at OpenZeppelin
 
 🌍 **Location**: Worldwide
 
@@ -116,7 +169,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 7. Lead Solutions Architect, Open Source at OpenZeppelin
+### 12. Lead Solutions Architect, Open Source at OpenZeppelin
 
 🌍 **Location**: Worldwide
 
@@ -126,7 +179,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 8. Blockchain Engineer - Smart Contracts & Backend at CoinMarketCap
+### 13. Blockchain Engineer - Smart Contracts & Backend at CoinMarketCap
 
 🌍 **Location**: Worldwide
 
@@ -136,7 +189,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 9. Data Integration Engineer at Applaudo
+### 14. Data Integration Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -146,7 +199,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 10. Data Platform Engineer at Applaudo
+### 15. Data Platform Engineer at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -156,7 +209,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 11. AI Internal Tools Engineer (Global) at beehiiv
+### 16. AI Internal Tools Engineer (Global) at beehiiv
 
 💰 **Salary**: $190,000 USD
 
@@ -168,7 +221,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 12. Senior Product Manager, Gameplay at Chess
+### 17. Senior Product Manager, Gameplay at Chess
 
 🌍 **Location**: Worldwide
 
@@ -178,7 +231,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 13. Binance Accelerator Program - Creator Partnership at Binance
+### 18. Binance Accelerator Program - Creator Partnership at Binance
 
 🌍 **Location**: Worldwide
 
@@ -188,7 +241,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 14. Lead Engineer, Growth at Circle
+### 19. Lead Engineer, Growth at Circle
 
 💰 **Salary**: $162,000+ USD
 
@@ -200,67 +253,13 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 15. Backend API Engineer at Supabase
+### 20. Backend API Engineer at Supabase
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Backend
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/backend-api-engineer-supabase)
-
----
-
-### 16. Product Lead, Analytics and OLAP at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Product Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-lead-analytics-and-olap-supabase)
-
----
-
-### 17. Engineering Manager, ChessKid at Chess
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-chesskid-chess)
-
----
-
-### 18. HR Generalist (People Partner) at Dandy
-
-💰 **Salary**: $91,200-$114,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: HR
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/hr-generalist-dandy)
-
----
-
-### 19. Corporate Account Executive III - France at Camunda
-
-💰 **Salary**: $137,400-$227,300 EUR
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/corporate-account-executive-iii-france-camunda)
-
----
-
-### 20. Senior DevOps Engineer at SafetyWing
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-devops-engineer-safetywing)
 
 ---
 
@@ -290,6 +289,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 18, 2026 at 00:00 UTC_
+_Last updated: December 19, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
