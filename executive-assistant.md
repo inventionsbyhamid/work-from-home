@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ## Available Positions (Last 30 Days)
 
-### 1. Compliance Head of Business Advisory at Binance
+### 1. Director, General Liability at Counterpart
+
+💰 **Salary**: $220,000-$260,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Executive Assistant
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-general-liability-counterpart)
+
+---
+
+### 2. Compliance Head of Business Advisory at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ---
 
-### 2. Head of Mergers and Acquisitions at Supabase
+### 3. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +40,7 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ---
 
-### 3. AI Native Chief of Staff to CEO at Paradox
+### 4. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -41,7 +53,7 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ---
 
-**Total Jobs**: 3 positions available
+**Total Jobs**: 4 positions available
 
 ---
 
@@ -69,6 +81,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 19, 2026 at 00:00 UTC_
+_Last updated: December 20, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
