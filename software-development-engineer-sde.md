@@ -302,30 +302,10 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 29. Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-e308be5b-8605-4294-8ddf-72d3f21442b8)
 
 ---
 
-### 30. Senior iOS Engineer, Foundations at Raya
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-ios-engineer-foundations-raya)
-
----
-
-
----
-
-**Total Jobs**: 30 positions available
+**Total Jobs**: 28 positions available
 
 ---
 
@@ -353,6 +333,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 19, 2026 at 00:01 UTC_
+_Last updated: December 20, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
