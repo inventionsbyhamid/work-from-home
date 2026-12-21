@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Frontend** from the past 30 days. 
 
 ## Available Positions (Last 30 Days)
 
-### 1. Senior Frontend Developer at Coalition Technologies
+### 1. Senior Front End Engineer, Angular and TypeScript at Pippin Title
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Frontend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-front-end-engineer-angular-and-typescript-pippin-title)
+
+---
+
+### 2. Senior Frontend Developer at Coalition Technologies
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Frontend** from the past 30 days. 
 
 ---
 
-### 2. TypeScript Engineer, JS Agent at Fingerprint
+### 3. TypeScript Engineer, JS Agent at Fingerprint
 
 💰 **Salary**: $130,000-$180,000 USD
 
@@ -33,7 +43,7 @@ Latest **100% remote** job opportunities in **Frontend** from the past 30 days. 
 
 ---
 
-**Total Jobs**: 2 positions available
+**Total Jobs**: 3 positions available
 
 ---
 
@@ -61,6 +71,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
