@@ -8,7 +8,27 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ## Available Positions (Last 30 Days)
 
-### 1. Freelance Customer Support Specialist at Pitch
+### 1. Director of Customer Success at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Support
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-customer-success-rwazi)
+
+---
+
+### 2. Unified Support Engineer at CloudLinux
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Support
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/unified-support-engineer-cloudlinux)
+
+---
+
+### 3. Freelance Customer Support Specialist at Pitch
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +38,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 2. Customer Care Specialist at SafetyWing
+### 4. Customer Care Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +48,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 3. Partnerships Inbound Specialist at SafetyWing
+### 5. Partnerships Inbound Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +58,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 4. Solutions Architect at GitLab
+### 6. Solutions Architect at GitLab
 
 💰 **Salary**: $113,000-$191,000 USD
 
@@ -50,7 +70,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 5. Global Settlements Associate 1 at Alpaca
+### 7. Global Settlements Associate 1 at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +80,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-### 6. Remote Patient Care Representative at Winona
+### 8. Remote Patient Care Representative at Winona
 
 🌍 **Location**: Worldwide
 
@@ -73,7 +93,7 @@ Latest **100% remote** job opportunities in **Customer Support** from the past 3
 
 ---
 
-**Total Jobs**: 6 positions available
+**Total Jobs**: 8 positions available
 
 ---
 
@@ -101,6 +121,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
