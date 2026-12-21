@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ## Available Positions (Last 30 Days)
 
-### 1. Director, Security Engineering at Chess
+### 1. GTM Engineering Lead at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Engineering Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/gtm-engineering-lead-rwazi)
+
+---
+
+### 2. Director, Security Engineering at Chess
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 2. Lead Engineer, Growth at Circle
+### 3. Lead Engineer, Growth at Circle
 
 💰 **Salary**: $162,000+ USD
 
@@ -30,7 +40,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 3. Engineering Manager, ChessKid at Chess
+### 4. Engineering Manager, ChessKid at Chess
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +50,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 4. Senior Manager Software Engineering at Empower
+### 5. Senior Manager Software Engineering at Empower
 
 💰 **Salary**: $127,900-$185,500 USD
 
@@ -52,7 +62,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 5. Engineering Manager, Production Engineering - Observability at GitLab
+### 6. Engineering Manager, Production Engineering - Observability at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -62,7 +72,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 6. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
+### 7. Director of Engineering, Dedicated Infrastructure & Platforms at GitLab
 
 💰 **Salary**: $212,000-$290,000 USD
 
@@ -74,7 +84,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 7. Engineering Manager, Americas at Customer.io
+### 8. Engineering Manager, Americas at Customer.io
 
 💰 **Salary**: $185,000-$215,000 USD
 
@@ -86,7 +96,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 8. Engineering Manager Expression of Interest at GitLab
+### 9. Engineering Manager Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -96,7 +106,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 9. Integration Architect at Applaudo
+### 10. Integration Architect at Applaudo
 
 🌍 **Location**: Worldwide
 
@@ -106,7 +116,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 10. Red Team Lead at Supabase
+### 11. Red Team Lead at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -119,7 +129,7 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-**Total Jobs**: 10 positions available
+**Total Jobs**: 11 positions available
 
 ---
 
@@ -147,6 +157,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
