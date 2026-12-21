@@ -8,7 +8,37 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ## Available Positions (Last 30 Days)
 
-### 1. Indie Game Producer, PC and Console at Yodo1
+### 1. Creative Pod Manager at Growthub
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Project Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/creative-pod-manager-growthub)
+
+---
+
+### 2. Head of Supply and Delivery at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Project Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-supply-and-delivery-rwazi)
+
+---
+
+### 3. Project Manager, AI Datasets at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Project Manager
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/project-manager-ai-datasets-rwazi)
+
+---
+
+### 4. Indie Game Producer, PC and Console at Yodo1
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +48,7 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ---
 
-### 2. GRC Manager at Offchain Labs
+### 5. GRC Manager at Offchain Labs
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +58,7 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 
 ---
 
-### 3. Senior Product Manager, Future Experience & Prototyping at Empower
+### 6. Senior Product Manager, Future Experience & Prototyping at Empower
 
 💰 **Salary**: $116,300-$168,650 USD
 
@@ -37,38 +67,6 @@ Latest **100% remote** job opportunities in **Project Manager** from the past 30
 📍 **Category**: Project Manager
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-product-manager-future-experience-prototyping-empower)
-
----
-
-### 4. Service Delivery Manager at Applaudo
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Project Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/service-delivery-manager-applaudo)
-
----
-
-### 5. Merchandise Operations Manager at Chess
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Project Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/merchandise-operations-manager-chess)
-
----
-
-### 6. Financial Data Manager at Counterpart
-
-💰 **Salary**: $150,000-$180,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Project Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/financial-data-manager-counterpart)
 
 ---
 
@@ -103,6 +101,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
