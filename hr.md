@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ## Available Positions (Last 30 Days)
 
-### 1. HR Generalist (People Partner) at Dandy
+### 1. Community & Belonging Partner at GitLab
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: HR
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/community-belonging-partner-gitlab)
+
+---
+
+### 2. HR Generalist (People Partner) at Dandy
 
 💰 **Salary**: $91,200-$114,000 USD
 
@@ -20,7 +30,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 2. Talent Operations Coordinator at Supabase
+### 3. Talent Operations Coordinator at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -30,7 +40,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 3. People Operations Specialist at Sourcegraph
+### 4. People Operations Specialist at Sourcegraph
 
 💰 **Salary**: $42,000-$140,000 USD
 
@@ -42,7 +52,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 4. Recruiter, R&D (APJ) at GitLab
+### 5. Recruiter, R&D (APJ) at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -52,23 +62,13 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 5. Senior People Business Partner, GTM at LiveKit
+### 6. Senior People Business Partner, GTM at LiveKit
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: HR
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-people-business-partner-gtm-livekit)
-
----
-
-### 6. People Benefits & Compliance Analyst at Applaudo
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: HR
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/people-benefits-compliance-analyst-applaudo)
 
 ---
 
@@ -103,6 +103,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
