@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Video Editor** from the past 30 da
 
 ## Available Positions (Last 30 Days)
 
-### 1. Video Editor at Winona
+### 1. Short Form Video Editor for Meta and TikTok Ads at Growthub
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Video Editor
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/short-form-video-editor-for-meta-and-tiktok-ads-growthub)
+
+---
+
+### 2. Video Editor at Winona
 
 🌍 **Location**: Worldwide
 
@@ -21,7 +31,7 @@ Latest **100% remote** job opportunities in **Video Editor** from the past 30 da
 
 ---
 
-**Total Jobs**: 1 positions available
+**Total Jobs**: 2 positions available
 
 ---
 
@@ -49,6 +59,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:01 UTC_
+_Last updated: December 21, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
