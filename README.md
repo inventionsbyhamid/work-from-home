@@ -18,35 +18,35 @@ We aggregate and curate remote job listings from top companies across the globe.
 
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
-- 🏠 **[AI/ML](ai-ml.md)** - 15 remote jobs available
-- 🏠 **[Admin](admin-role.md)** - 3 remote jobs available
-- 🏠 **[Backend](backend.md)** - 36 remote jobs available
-- 🏠 **[Business Development](business-development.md)** - 16 remote jobs available
-- 🏠 **[Copywriter](copywriter.md)** - 2 remote jobs available
-- 🏠 **[Customer Success](customer-success.md)** - 2 remote jobs available
-- 🏠 **[Customer Support](customer-support.md)** - 6 remote jobs available
-- 🏠 **[Data Analyst](data-analyst.md)** - 11 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 15 remote jobs available
-- 🏠 **[Engineering Manager](engineering-manager.md)** - 10 remote jobs available
+- 🏠 **[AI/ML](ai-ml.md)** - 18 remote jobs available
+- 🏠 **[Admin](admin-role.md)** - 2 remote jobs available
+- 🏠 **[Backend](backend.md)** - 35 remote jobs available
+- 🏠 **[Business Development](business-development.md)** - 21 remote jobs available
+- 🏠 **[Copywriter](copywriter.md)** - 3 remote jobs available
+- 🏠 **[Customer Success](customer-success.md)** - 4 remote jobs available
+- 🏠 **[Customer Support](customer-support.md)** - 8 remote jobs available
+- 🏠 **[Data Analyst](data-analyst.md)** - 12 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 13 remote jobs available
+- 🏠 **[Engineering Manager](engineering-manager.md)** - 11 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 4 remote jobs available
 - 🏠 **[Finance](finance.md)** - 17 remote jobs available
-- 🏠 **[Frontend](frontend.md)** - 2 remote jobs available
+- 🏠 **[Frontend](frontend.md)** - 3 remote jobs available
 - 🏠 **[Fullstack](fullstack.md)** - 11 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 3 remote jobs available
 - 🏠 **[HR](hr.md)** - 6 remote jobs available
 - 🏠 **[Intern](intern.md)** - 3 remote jobs available
-- 🏠 **[Legal](legal.md)** - 6 remote jobs available
-- 🏠 **[Marketing](marketing.md)** - 26 remote jobs available
+- 🏠 **[Legal](legal.md)** - 5 remote jobs available
+- 🏠 **[Marketing](marketing.md)** - 33 remote jobs available
 - 🏠 **[Product Manager](product-manager.md)** - 11 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 6 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 2 remote jobs available
 - 🏠 **[Research](research.md)** - 10 remote jobs available
-- 🏠 **[Sales](sales.md)** - 16 remote jobs available
-- 🏠 **[Security Engineer](security-engineer.md)** - 17 remote jobs available
+- 🏠 **[Sales](sales.md)** - 18 remote jobs available
+- 🏠 **[Security Engineer](security-engineer.md)** - 18 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 1 remote job available
-- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 28 remote jobs available
+- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 27 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 3 remote jobs available
-- 🏠 **[Video Editor](video-editor.md)** - 1 remote job available
+- 🏠 **[Video Editor](video-editor.md)** - 2 remote jobs available
 
 
 ---
@@ -55,213 +55,203 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Director, General Liability at Counterpart
-
-💰 **Salary**: $220,000-$260,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-general-liability-counterpart)
-
----
-
-### 2. Senior Account Executive - AMER (Remote) at Customer.io
-
-💰 **Salary**: $230,000-$260,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-account-executive-amer-customer-io)
-
----
-
-### 3. Senior Institutional Business Development at Nethermind
+### 1. Senior Development Manager at Educate!
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Business Development
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-institutional-business-development-nethermind)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-development-manager-educate)
 
 ---
 
-### 4. Senior Security Engineer at Defuse Labs
+### 2. Short Form Video Editor for Meta and TikTok Ads at Growthub
 
 🌍 **Location**: Worldwide
 
-📍 **Category**: Security Engineer
+📍 **Category**: Video Editor
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-security-engineer-defuse-labs)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/short-form-video-editor-for-meta-and-tiktok-ads-growthub)
 
 ---
 
-### 5. Director of SMB Sales at Uscreen
+### 3. UGC Manager at Growthub
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ugc-manager-growthub)
+
+---
+
+### 4. Junior Creative Strategist at Growthub
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/junior-creative-strategist-growthub)
+
+---
+
+### 5. Creative Strategist at Growthub
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/creative-strategist-growthub)
+
+---
+
+### 6. Creative Pod Manager at Growthub
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/creative-pod-manager-growthub)
+
+---
+
+### 7. Director of Customer Success at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Success
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-customer-success-rwazi)
+
+---
+
+### 8. Customer Success Manager at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Success
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/customer-success-manager-rwazi)
+
+---
+
+### 9. Director of Marketing at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-marketing-rwazi)
+
+---
+
+### 10. GTM Engineering Lead at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/gtm-engineering-lead-rwazi)
+
+---
+
+### 11. Sales Director, Monetization at Rwazi
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Sales
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-smb-sales-uscreen)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/sales-director-monetization-rwazi)
 
 ---
 
-### 6. Junior Crypto Trader at Acera
-
-💰 **Salary**: $44,000-$56,000 USD
+### 12. Account Executive at Rwazi
 
 🌍 **Location**: Worldwide
 
-📍 **Category**: Finance
+📍 **Category**: Sales
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/junior-crypto-trader-acera)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/account-executive-rwazi)
 
 ---
 
-### 7. Senior Events Manager at Circle
-
-💰 **Salary**: $135,000-$138,000 USD
+### 13. Head of Supply and Delivery at Rwazi
 
 🌍 **Location**: Worldwide
 
-📍 **Category**: Marketing
+📍 **Category**: Project Manager
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-events-manager-circle)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-supply-and-delivery-rwazi)
 
 ---
 
-### 8. Global Head of Brand Marketing at Binance
+### 14. Supply and Acquisition Lead at Rwazi
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Marketing
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-head-of-brand-marketing-binance)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/supply-and-acquisition-lead-rwazi)
 
 ---
 
-### 9. Experto en Psicometría y Analítica Educativa at Applaudo
+### 15. Project Manager, AI Datasets at Rwazi
 
 🌍 **Location**: Worldwide
 
-📍 **Category**: Research
+📍 **Category**: Project Manager
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/experto-en-psicometria-y-analitica-educativa-applaudo)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/project-manager-ai-datasets-rwazi)
 
 ---
 
-### 10. Especialista Senior en Ciencia de la Lectura y Remediación Lectora at Applaudo
+### 16. Data Quality Assurance Manager, AI Datasets at Rwazi
 
 🌍 **Location**: Worldwide
 
-📍 **Category**: Research
+📍 **Category**: Quality Assurance (QA)
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/especialista-senior-en-ciencia-de-la-lectura-y-remediacion-lectora-applaudo)
-
----
-
-### 11. Content Editor at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Copywriter
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/content-editor-binance)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/data-quality-assurance-manager-ai-datasets-rwazi)
 
 ---
 
-### 12. Director, Security Engineering at Chess
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-security-engineering-chess)
-
----
-
-### 13. Field Events and Tradeshows Manager at LiveKit
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/field-events-and-tradeshows-manager-livekit)
-
----
-
-### 14. Senior Protocol Engineer, Midnight at OpenZeppelin
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-protocol-engineer-midnight-openzeppelin)
-
----
-
-### 15. Lead Solutions Architect, Open Source at OpenZeppelin
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Research
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/lead-solutions-architect-open-source-openzeppelin)
-
----
-
-### 16. Blockchain Engineer - Smart Contracts & Backend at CoinMarketCap
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/blockchain-engineer-smart-contracts-backend-coinmarketcap)
-
----
-
-### 17. Data Integration Engineer at Applaudo
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Data Analyst
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/data-integration-engineer-applaudo)
-
----
-
-### 18. Data Platform Engineer at Applaudo
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Data Analyst
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/data-platform-engineer-applaudo)
-
----
-
-### 19. AI Internal Tools Engineer (Global) at beehiiv
-
-💰 **Salary**: $190,000 USD
+### 17. Forward Deployed Engineer at Rwazi
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: AI/ML
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ai-internal-tools-engineer-beehiiv)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/forward-deployed-engineer-rwazi)
 
 ---
 
-### 20. Senior Product Manager, Gameplay at Chess
+### 18. Finance Manager - Global Operations at Rwazi
 
 🌍 **Location**: Worldwide
 
-📍 **Category**: Product Manager
+📍 **Category**: Finance
 
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-product-manager-gameplay-remote-chess)
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/finance-manager-global-operations-rwazi)
+
+---
+
+### 19. Growth Marketing Manager, Developer Tools at Bitrise
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Marketing
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/growth-marketing-manager-developer-tools-bitrise)
+
+---
+
+### 20. Senior Database and Data Migration Engineer at Pippin Title
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Backend
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-database-and-data-migration-engineer-pippin-title)
 
 ---
 
@@ -291,6 +281,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
