@@ -8,7 +8,67 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ## Available Positions (Last 30 Days)
 
-### 1. Director, General Liability at Counterpart
+### 1. Senior Development Manager at Educate!
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-development-manager-educate)
+
+---
+
+### 2. Director of Marketing at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-marketing-rwazi)
+
+---
+
+### 3. Sales Director, Monetization at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/sales-director-monetization-rwazi)
+
+---
+
+### 4. Account Executive at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/account-executive-rwazi)
+
+---
+
+### 5. Head of Supply and Delivery at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-supply-and-delivery-rwazi)
+
+---
+
+### 6. Supply and Acquisition Lead at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Business Development
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/supply-and-acquisition-lead-rwazi)
+
+---
+
+### 7. Director, General Liability at Counterpart
 
 💰 **Salary**: $220,000-$260,000 USD
 
@@ -20,7 +80,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 2. Senior Institutional Business Development at Nethermind
+### 8. Senior Institutional Business Development at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -30,7 +90,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 3. Binance Accelerator Program - Creator Partnership at Binance
+### 9. Binance Accelerator Program - Creator Partnership at Binance
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +100,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 4. Senior Affiliates & Referral Operations (APAC Based) at Binance
+### 10. Senior Affiliates & Referral Operations (APAC Based) at Binance
 
 🌍 **Location**: Worldwide
 
@@ -50,7 +110,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 5. Partnerships Inbound Specialist at SafetyWing
+### 11. Partnerships Inbound Specialist at SafetyWing
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +120,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 6. Tokenization Solutions Architect at OpenZeppelin
+### 12. Tokenization Solutions Architect at OpenZeppelin
 
 🌍 **Location**: Worldwide
 
@@ -70,7 +130,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 7. Account Executive (U.S.) Sales at beehiiv
+### 13. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -82,7 +142,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 8. Product Manager - Market Data at Alpaca
+### 14. Product Manager - Market Data at Alpaca
 
 🌍 **Location**: Worldwide
 
@@ -92,7 +152,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 9. Inside Account Executive at Dandy
+### 15. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -102,7 +162,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 10. Senior Business Development Executive, Web3 Security at Nethermind
+### 16. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -112,7 +172,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 11. Revenue Operations Manager at Canonical
+### 17. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -122,7 +182,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 12. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 18. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -132,7 +192,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 13. Head of Mergers and Acquisitions at Supabase
+### 19. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -142,7 +202,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 14. AI Native Chief of Staff to CEO at Paradox
+### 20. AI Native Chief of Staff to CEO at Paradox
 
 🌍 **Location**: Worldwide
 
@@ -152,7 +212,7 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 15. Business Development, VIP Acquisition Lead at Phantom
+### 21. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -162,20 +222,10 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 16. Influencer and Media Manager at Yodo1
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/influencer-and-media-manager-yodo1)
 
 ---
 
-
----
-
-**Total Jobs**: 16 positions available
+**Total Jobs**: 21 positions available
 
 ---
 
@@ -203,6 +253,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
