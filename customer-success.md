@@ -8,7 +8,37 @@ Latest **100% remote** job opportunities in **Customer Success** from the past 3
 
 ## Available Positions (Last 30 Days)
 
-### 1. Binance Accelerator Program - Creator Partnership at Binance
+### 1. Director of Customer Success at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Success
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-of-customer-success-rwazi)
+
+---
+
+### 2. Customer Success Manager at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Success
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/customer-success-manager-rwazi)
+
+---
+
+### 3. Forward Deployed Engineer at Rwazi
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Success
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/forward-deployed-engineer-rwazi)
+
+---
+
+### 4. Binance Accelerator Program - Creator Partnership at Binance
 
 🌍 **Location**: Worldwide
 
@@ -18,22 +48,10 @@ Latest **100% remote** job opportunities in **Customer Success** from the past 3
 
 ---
 
-### 2. Senior Customer Intelligence Manager at Camunda
-
-💰 **Salary**: $126,000-$203,100 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Customer Success
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-customer-intelligence-manager-camunda)
 
 ---
 
-
----
-
-**Total Jobs**: 2 positions available
+**Total Jobs**: 4 positions available
 
 ---
 
@@ -61,6 +79,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 20, 2026 at 00:00 UTC_
+_Last updated: December 21, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
