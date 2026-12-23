@@ -18,31 +18,32 @@ We aggregate and curate remote job listings from top companies across the globe.
 
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
-- 🏠 **[AI/ML](ai-ml.md)** - 18 remote jobs available
+- 🏠 **[AI/ML](ai-ml.md)** - 17 remote jobs available
 - 🏠 **[Admin](admin-role.md)** - 2 remote jobs available
-- 🏠 **[Backend](backend.md)** - 35 remote jobs available
-- 🏠 **[Business Development](business-development.md)** - 21 remote jobs available
+- 🏠 **[Backend](backend.md)** - 34 remote jobs available
+- 🏠 **[Business Development](business-development.md)** - 22 remote jobs available
 - 🏠 **[Copywriter](copywriter.md)** - 3 remote jobs available
 - 🏠 **[Customer Success](customer-success.md)** - 4 remote jobs available
 - 🏠 **[Customer Support](customer-support.md)** - 7 remote jobs available
 - 🏠 **[Data Analyst](data-analyst.md)** - 12 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 13 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 12 remote jobs available
 - 🏠 **[Engineering Manager](engineering-manager.md)** - 10 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 4 remote jobs available
-- 🏠 **[Finance](finance.md)** - 17 remote jobs available
+- 🏠 **[Finance](finance.md)** - 18 remote jobs available
 - 🏠 **[Frontend](frontend.md)** - 3 remote jobs available
-- 🏠 **[Fullstack](fullstack.md)** - 11 remote jobs available
+- 🏠 **[Fullstack](fullstack.md)** - 10 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 2 remote jobs available
 - 🏠 **[HR](hr.md)** - 6 remote jobs available
 - 🏠 **[Intern](intern.md)** - 3 remote jobs available
 - 🏠 **[Legal](legal.md)** - 5 remote jobs available
 - 🏠 **[Marketing](marketing.md)** - 32 remote jobs available
+- 🏠 **[Product Designer](product-designer.md)** - 2 remote jobs available
 - 🏠 **[Product Manager](product-manager.md)** - 11 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 6 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 2 remote jobs available
 - 🏠 **[Research](research.md)** - 10 remote jobs available
-- 🏠 **[Sales](sales.md)** - 18 remote jobs available
-- 🏠 **[Security Engineer](security-engineer.md)** - 17 remote jobs available
+- 🏠 **[Sales](sales.md)** - 19 remote jobs available
+- 🏠 **[Security Engineer](security-engineer.md)** - 18 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 1 remote job available
 - 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 27 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 3 remote jobs available
@@ -55,7 +56,59 @@ Click on any category below to see all available remote positions. **All jobs ar
 
 Here are the **20 most recent 100% remote job opportunities** from top companies worldwide.
 
-### 1. Senior Development Manager at Educate!
+### 1. Staff Security Engineer, AppSec at DuckDuckGo
+
+💰 **Salary**: $239,033 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Security Engineer
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/staff-security-engineer-appsec-duckduckgo)
+
+---
+
+### 2. Internal Controls Lead at Binance
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Finance
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/internal-controls-lead-binance)
+
+---
+
+### 3. Business Development Manager, AdTech at Yodo1
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/business-development-manager-adtech-yodo1)
+
+---
+
+### 4. Senior Product Designer at Supabase
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Product Designer
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-product-designer-supabase)
+
+---
+
+### 5. Product Designer at SafetyWing
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Product Designer
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-designer-safetywing)
+
+---
+
+### 6. Senior Development Manager at Educate!
 
 🌍 **Location**: Worldwide
 
@@ -65,7 +118,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 2. Short Form Video Editor for Meta and TikTok Ads at Growthub
+### 7. Short Form Video Editor for Meta and TikTok Ads at Growthub
 
 🌍 **Location**: Worldwide
 
@@ -75,7 +128,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 3. UGC Manager at Growthub
+### 8. UGC Manager at Growthub
 
 🌍 **Location**: Worldwide
 
@@ -85,7 +138,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 4. Junior Creative Strategist at Growthub
+### 9. Junior Creative Strategist at Growthub
 
 🌍 **Location**: Worldwide
 
@@ -95,7 +148,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 5. Creative Strategist at Growthub
+### 10. Creative Strategist at Growthub
 
 🌍 **Location**: Worldwide
 
@@ -105,7 +158,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 6. Creative Pod Manager at Growthub
+### 11. Creative Pod Manager at Growthub
 
 🌍 **Location**: Worldwide
 
@@ -115,7 +168,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 7. Director of Customer Success at Rwazi
+### 12. Director of Customer Success at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -125,7 +178,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 8. Customer Success Manager at Rwazi
+### 13. Customer Success Manager at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -135,7 +188,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 9. Director of Marketing at Rwazi
+### 14. Director of Marketing at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -145,7 +198,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 10. GTM Engineering Lead at Rwazi
+### 15. GTM Engineering Lead at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -155,7 +208,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 11. Sales Director, Monetization at Rwazi
+### 16. Sales Director, Monetization at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -165,7 +218,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 12. Account Executive at Rwazi
+### 17. Account Executive at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -175,7 +228,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 13. Head of Supply and Delivery at Rwazi
+### 18. Head of Supply and Delivery at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -185,7 +238,7 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 14. Supply and Acquisition Lead at Rwazi
+### 19. Supply and Acquisition Lead at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -195,63 +248,13 @@ Here are the **20 most recent 100% remote job opportunities** from top companies
 
 ---
 
-### 15. Project Manager, AI Datasets at Rwazi
+### 20. Project Manager, AI Datasets at Rwazi
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Project Manager
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/project-manager-ai-datasets-rwazi)
-
----
-
-### 16. Data Quality Assurance Manager, AI Datasets at Rwazi
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Quality Assurance (QA)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/data-quality-assurance-manager-ai-datasets-rwazi)
-
----
-
-### 17. Forward Deployed Engineer at Rwazi
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: AI/ML
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/forward-deployed-engineer-rwazi)
-
----
-
-### 18. Finance Manager - Global Operations at Rwazi
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/finance-manager-global-operations-rwazi)
-
----
-
-### 19. Growth Marketing Manager, Developer Tools at Bitrise
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/growth-marketing-manager-developer-tools-bitrise)
-
----
-
-### 20. Senior Database and Data Migration Engineer at Pippin Title
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-database-and-data-migration-engineer-pippin-title)
 
 ---
 
@@ -281,6 +284,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 22, 2026 at 00:00 UTC_
+_Last updated: December 23, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
