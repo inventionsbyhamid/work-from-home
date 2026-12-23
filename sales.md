@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ## Available Positions (Last 30 Days)
 
-### 1. Director of Customer Success at Rwazi
+### 1. Business Development Manager, AdTech at Yodo1
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Sales
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/business-development-manager-adtech-yodo1)
+
+---
+
+### 2. Director of Customer Success at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +28,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 2. Sales Director, Monetization at Rwazi
+### 3. Sales Director, Monetization at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +38,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 3. Account Executive at Rwazi
+### 4. Account Executive at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +48,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 4. Senior Account Executive - AMER (Remote) at Customer.io
+### 5. Senior Account Executive - AMER (Remote) at Customer.io
 
 💰 **Salary**: $230,000-$260,000 USD
 
@@ -50,7 +60,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 5. Director of SMB Sales at Uscreen
+### 6. Director of SMB Sales at Uscreen
 
 🌍 **Location**: Worldwide
 
@@ -60,7 +70,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 6. Corporate Account Executive III - France at Camunda
+### 7. Corporate Account Executive III - France at Camunda
 
 💰 **Salary**: $137,400-$227,300 EUR
 
@@ -72,7 +82,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 7. Enterprise Account Executive III - NA at Camunda
+### 8. Enterprise Account Executive III - NA at Camunda
 
 💰 **Salary**: $281,300-$453,500 USD
 
@@ -84,7 +94,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 8. Enterprise Account Executive at Fingerprint
+### 9. Enterprise Account Executive at Fingerprint
 
 💰 **Salary**: $125,000-$150,000 USD
 
@@ -96,7 +106,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 9. Account Executive (U.S.) Sales at beehiiv
+### 10. Account Executive (U.S.) Sales at beehiiv
 
 💰 **Salary**: $90,000-$180,000 USD
 
@@ -108,7 +118,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 10. Solutions Architect at GitLab
+### 11. Solutions Architect at GitLab
 
 💰 **Salary**: $113,000-$191,000 USD
 
@@ -120,7 +130,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 11. Enterprise Account Executive III - Netherlands at Camunda
+### 12. Enterprise Account Executive III - Netherlands at Camunda
 
 🌍 **Location**: Worldwide
 
@@ -130,7 +140,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 12. Inside Account Executive at Dandy
+### 13. Inside Account Executive at Dandy
 
 🌍 **Location**: Worldwide
 
@@ -140,7 +150,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 13. Senior Business Development Executive, Web3 Security at Nethermind
+### 14. Senior Business Development Executive, Web3 Security at Nethermind
 
 🌍 **Location**: Worldwide
 
@@ -150,7 +160,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 14. Sales Expression of Interest at GitLab
+### 15. Sales Expression of Interest at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -160,7 +170,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 15. Revenue Operations Manager at Canonical
+### 16. Revenue Operations Manager at Canonical
 
 🌍 **Location**: Worldwide
 
@@ -170,7 +180,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 16. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
+### 17. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
 
 🌍 **Location**: Worldwide
 
@@ -180,7 +190,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 17. Sales Engineer at Dandy
+### 18. Sales Engineer at Dandy
 
 💰 **Salary**: $84,000-$105,000 USD
 
@@ -192,7 +202,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 18. Business Development, VIP Acquisition Lead at Phantom
+### 19. Business Development, VIP Acquisition Lead at Phantom
 
 🌍 **Location**: Worldwide
 
@@ -205,7 +215,7 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-**Total Jobs**: 18 positions available
+**Total Jobs**: 19 positions available
 
 ---
 
@@ -233,6 +243,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 22, 2026 at 00:01 UTC_
+_Last updated: December 23, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
