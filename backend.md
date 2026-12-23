@@ -358,20 +358,10 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 35. Senior Server Engineer, Foundations at Raya
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-server-engineer-foundations-remote-raya)
 
 ---
 
-
----
-
-**Total Jobs**: 35 positions available
+**Total Jobs**: 34 positions available
 
 ---
 
@@ -399,6 +389,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 22, 2026 at 00:00 UTC_
+_Last updated: December 23, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
