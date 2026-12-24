@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **Customer Success** from the past 3
 
 ## Available Positions (Last 30 Days)
 
-### 1. Director of Customer Success at Rwazi
+### 1. Manager, Training and Enablement at Cloudbeds
+
+💰 **Salary**: $110,000-$135,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Customer Success
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/manager-training-and-enablement-cloudbeds)
+
+---
+
+### 2. Director of Customer Success at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **Customer Success** from the past 3
 
 ---
 
-### 2. Customer Success Manager at Rwazi
+### 3. Customer Success Manager at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -28,7 +40,7 @@ Latest **100% remote** job opportunities in **Customer Success** from the past 3
 
 ---
 
-### 3. Forward Deployed Engineer at Rwazi
+### 4. Forward Deployed Engineer at Rwazi
 
 🌍 **Location**: Worldwide
 
@@ -38,7 +50,7 @@ Latest **100% remote** job opportunities in **Customer Success** from the past 3
 
 ---
 
-### 4. Binance Accelerator Program - Creator Partnership at Binance
+### 5. Binance Accelerator Program - Creator Partnership at Binance
 
 🌍 **Location**: Worldwide
 
@@ -51,7 +63,7 @@ Latest **100% remote** job opportunities in **Customer Success** from the past 3
 
 ---
 
-**Total Jobs**: 4 positions available
+**Total Jobs**: 5 positions available
 
 ---
 
@@ -79,6 +91,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 23, 2026 at 00:00 UTC_
+_Last updated: December 24, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
