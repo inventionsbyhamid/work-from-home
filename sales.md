@@ -190,32 +190,10 @@ Latest **100% remote** job opportunities in **Sales** from the past 30 days. All
 
 ---
 
-### 18. Sales Engineer at Dandy
-
-💰 **Salary**: $84,000-$105,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/sales-engineer-dandy)
 
 ---
 
-### 19. Business Development, VIP Acquisition Lead at Phantom
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Sales
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/business-development-vip-acquisition-lead-phantom)
-
----
-
-
----
-
-**Total Jobs**: 19 positions available
+**Total Jobs**: 17 positions available
 
 ---
 
@@ -243,6 +221,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 23, 2026 at 00:01 UTC_
+_Last updated: December 24, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
