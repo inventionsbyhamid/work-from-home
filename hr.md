@@ -8,7 +8,19 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ## Available Positions (Last 30 Days)
 
-### 1. Community & Belonging Partner at GitLab
+### 1. Manager, Training and Enablement at Cloudbeds
+
+💰 **Salary**: $110,000-$135,000 USD
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: HR
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/manager-training-and-enablement-cloudbeds)
+
+---
+
+### 2. Community & Belonging Partner at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -18,7 +30,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 2. HR Generalist (People Partner) at Dandy
+### 3. HR Generalist (People Partner) at Dandy
 
 💰 **Salary**: $91,200-$114,000 USD
 
@@ -30,7 +42,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 3. Talent Operations Coordinator at Supabase
+### 4. Talent Operations Coordinator at Supabase
 
 🌍 **Location**: Worldwide
 
@@ -40,7 +52,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 4. People Operations Specialist at Sourcegraph
+### 5. People Operations Specialist at Sourcegraph
 
 💰 **Salary**: $42,000-$140,000 USD
 
@@ -52,7 +64,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 5. Recruiter, R&D (APJ) at GitLab
+### 6. Recruiter, R&D (APJ) at GitLab
 
 🌍 **Location**: Worldwide
 
@@ -62,7 +74,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-### 6. Senior People Business Partner, GTM at LiveKit
+### 7. Senior People Business Partner, GTM at LiveKit
 
 🌍 **Location**: Worldwide
 
@@ -75,7 +87,7 @@ Latest **100% remote** job opportunities in **HR** from the past 30 days. All po
 
 ---
 
-**Total Jobs**: 6 positions available
+**Total Jobs**: 7 positions available
 
 ---
 
@@ -103,6 +115,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 23, 2026 at 00:00 UTC_
+_Last updated: December 24, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
