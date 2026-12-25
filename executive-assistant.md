@@ -8,7 +8,17 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ## Available Positions (Last 30 Days)
 
-### 1. Director, General Liability at Counterpart
+### 1. VP of Privacy and Security Engineering at Chess
+
+🌍 **Location**: Worldwide
+
+📍 **Category**: Executive Assistant
+
+🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/vp-of-privacy-and-security-engineering-chess)
+
+---
+
+### 2. Director, General Liability at Counterpart
 
 💰 **Salary**: $220,000-$260,000 USD
 
@@ -20,7 +30,7 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ---
 
-### 2. Compliance Head of Business Advisory at Binance
+### 3. Compliance Head of Business Advisory at Binance
 
 🌍 **Location**: Worldwide
 
@@ -30,23 +40,13 @@ Latest **100% remote** job opportunities in **Executive Assistant** from the pas
 
 ---
 
-### 3. Head of Mergers and Acquisitions at Supabase
+### 4. Head of Mergers and Acquisitions at Supabase
 
 🌍 **Location**: Worldwide
 
 📍 **Category**: Executive Assistant
 
 🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-mergers-and-acquisitions-supabase)
-
----
-
-### 4. AI Native Chief of Staff to CEO at Paradox
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Executive Assistant
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/ai-native-chief-of-staff-to-ceo-paradox)
 
 ---
 
@@ -81,6 +81,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 24, 2026 at 00:00 UTC_
+_Last updated: December 25, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
