@@ -180,30 +180,10 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 17. Junior Market Analyst at MEYA HOLDINGS LTD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/junior-market-analyst-meya-holdings-ltd)
 
 ---
 
-### 18. Global Settlements Associate 1 at Alpaca
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-settlements-associate-1-alpaca)
-
----
-
-
----
-
-**Total Jobs**: 18 positions available
+**Total Jobs**: 16 positions available
 
 ---
 
@@ -231,6 +211,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 24, 2026 at 00:00 UTC_
+_Last updated: December 25, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
