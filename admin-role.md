@@ -20,20 +20,10 @@ Latest **100% remote** job opportunities in **Admin** from the past 30 days. All
 
 ---
 
-### 2. Internal IT Manager at Clutch
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Admin
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/internal-it-manager-clutch)
 
 ---
 
-
----
-
-**Total Jobs**: 2 positions available
+**Total Jobs**: 1 positions available
 
 ---
 
@@ -61,6 +51,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 25, 2026 at 00:00 UTC_
+_Last updated: December 26, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
