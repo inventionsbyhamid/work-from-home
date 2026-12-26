@@ -144,32 +144,10 @@ Latest **100% remote** job opportunities in **AI/ML** from the past 30 days. All
 
 ---
 
-### 14. Internal IT Manager at Clutch
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: AI/ML
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/internal-it-manager-clutch)
 
 ---
 
-### 15. Senior Full Stack Software Engineer II, Agentic Apps at Kit
-
-💰 **Salary**: $186,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: AI/ML
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-full-stack-software-engineer-ii-agentic-apps-kit)
-
----
-
-
----
-
-**Total Jobs**: 15 positions available
+**Total Jobs**: 13 positions available
 
 ---
 
@@ -197,6 +175,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 25, 2026 at 00:00 UTC_
+_Last updated: December 26, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
