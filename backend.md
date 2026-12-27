@@ -298,20 +298,10 @@ Latest **100% remote** job opportunities in **Backend** from the past 30 days. A
 
 ---
 
-### 29. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Backend
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-threat-research-engineer-security-factory-threat-research-gitlab)
 
 ---
 
-
----
-
-**Total Jobs**: 29 positions available
+**Total Jobs**: 28 positions available
 
 ---
 
@@ -339,6 +329,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 26, 2026 at 00:00 UTC_
+_Last updated: December 27, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
