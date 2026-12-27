@@ -240,30 +240,10 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 23. Engineering Manager Expression of Interest at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-expression-of-interest-gitlab)
 
 ---
 
-### 24. Engineering Productivity Engineer at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-productivity-engineer-supabase)
-
----
-
-
----
-
-**Total Jobs**: 24 positions available
+**Total Jobs**: 22 positions available
 
 ---
 
@@ -291,6 +271,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 26, 2026 at 00:01 UTC_
+_Last updated: December 27, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
