@@ -160,30 +160,10 @@ Latest **100% remote** job opportunities in **Security Engineer** from the past 
 
 ---
 
-### 16. Senior Threat Research Engineer, Security Factory: Threat Research at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-threat-research-engineer-security-factory-threat-research-gitlab)
 
 ---
 
-### 17. Product Security Engineer at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/product-security-engineer-supabase)
-
----
-
-
----
-
-**Total Jobs**: 17 positions available
+**Total Jobs**: 15 positions available
 
 ---
 
@@ -211,6 +191,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 26, 2026 at 00:01 UTC_
+_Last updated: December 27, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
