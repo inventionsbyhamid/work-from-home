@@ -18,22 +18,22 @@ We aggregate and curate remote job listings from top companies across the globe.
 
 Click on any category below to see all available remote positions. **All jobs are 100% remote - work from anywhere!**
 
-- 🏠 **[AI/ML](ai-ml.md)** - 13 remote jobs available
+- 🏠 **[AI/ML](ai-ml.md)** - 12 remote jobs available
 - 🏠 **[Admin](admin-role.md)** - 1 remote job available
-- 🏠 **[Backend](backend.md)** - 29 remote jobs available
-- 🏠 **[Business Development](business-development.md)** - 20 remote jobs available
+- 🏠 **[Backend](backend.md)** - 28 remote jobs available
+- 🏠 **[Business Development](business-development.md)** - 18 remote jobs available
 - 🏠 **[Copywriter](copywriter.md)** - 3 remote jobs available
 - 🏠 **[Customer Success](customer-success.md)** - 5 remote jobs available
 - 🏠 **[Customer Support](customer-support.md)** - 6 remote jobs available
 - 🏠 **[Data Analyst](data-analyst.md)** - 10 remote jobs available
-- 🏠 **[DevOps](devops.md)** - 11 remote jobs available
-- 🏠 **[Engineering Manager](engineering-manager.md)** - 10 remote jobs available
-- 🏠 **[Executive Assistant](executive-assistant.md)** - 4 remote jobs available
-- 🏠 **[Finance](finance.md)** - 16 remote jobs available
+- 🏠 **[DevOps](devops.md)** - 10 remote jobs available
+- 🏠 **[Engineering Manager](engineering-manager.md)** - 9 remote jobs available
+- 🏠 **[Executive Assistant](executive-assistant.md)** - 3 remote jobs available
+- 🏠 **[Finance](finance.md)** - 12 remote jobs available
 - 🏠 **[Frontend](frontend.md)** - 3 remote jobs available
 - 🏠 **[Fullstack](fullstack.md)** - 8 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 2 remote jobs available
-- 🏠 **[HR](hr.md)** - 6 remote jobs available
+- 🏠 **[HR](hr.md)** - 5 remote jobs available
 - 🏠 **[Intern](intern.md)** - 3 remote jobs available
 - 🏠 **[Legal](legal.md)** - 5 remote jobs available
 - 🏠 **[Marketing](marketing.md)** - 31 remote jobs available
@@ -41,11 +41,11 @@ Click on any category below to see all available remote positions. **All jobs ar
 - 🏠 **[Product Manager](product-manager.md)** - 12 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 6 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 1 remote job available
-- 🏠 **[Research](research.md)** - 9 remote jobs available
-- 🏠 **[Sales](sales.md)** - 17 remote jobs available
-- 🏠 **[Security Engineer](security-engineer.md)** - 17 remote jobs available
+- 🏠 **[Research](research.md)** - 7 remote jobs available
+- 🏠 **[Sales](sales.md)** - 16 remote jobs available
+- 🏠 **[Security Engineer](security-engineer.md)** - 15 remote jobs available
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 1 remote job available
-- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 24 remote jobs available
+- 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 22 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 2 remote jobs available
 - 🏠 **[Video Editor](video-editor.md)** - 2 remote jobs available
 
@@ -286,6 +286,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 26, 2026 at 00:00 UTC_
+_Last updated: December 27, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
