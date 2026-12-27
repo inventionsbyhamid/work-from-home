@@ -192,30 +192,10 @@ Latest **100% remote** job opportunities in **Business Development** from the pa
 
 ---
 
-### 19. Global Crypto-as-a-Service Partnership - Senior Specialist at Binance
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-crypto-as-a-service-partnership-senior-specialist-binance)
 
 ---
 
-### 20. Head of Mergers and Acquisitions at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Business Development
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/head-of-mergers-and-acquisitions-supabase)
-
----
-
-
----
-
-**Total Jobs**: 20 positions available
+**Total Jobs**: 18 positions available
 
 ---
 
@@ -243,6 +223,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 26, 2026 at 00:00 UTC_
+_Last updated: December 27, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
