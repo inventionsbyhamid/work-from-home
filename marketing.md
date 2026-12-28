@@ -318,20 +318,10 @@ Latest **100% remote** job opportunities in **Marketing** from the past 30 days.
 
 ---
 
-### 31. Art Manager, Creative Services at Yodo1
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Marketing
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/art-manager-creative-services-yodo1)
 
 ---
 
-
----
-
-**Total Jobs**: 31 positions available
+**Total Jobs**: 30 positions available
 
 ---
 
@@ -359,6 +349,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 27, 2026 at 00:00 UTC_
+_Last updated: December 28, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
