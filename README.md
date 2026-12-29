@@ -47,7 +47,7 @@ Click on any category below to see all available remote positions. **All jobs ar
 - 🏠 **[Social Media Manager](social-media-manager.md)** - 1 remote job available
 - 🏠 **[Software Development Engineer (SDE)](software-development-engineer-sde.md)** - 22 remote jobs available
 - 🏠 **[Technical Writer](technical-writer.md)** - 2 remote jobs available
-- 🏠 **[Video Editor](video-editor.md)** - 2 remote jobs available
+- 🏠 **[Video Editor](video-editor.md)** - 1 remote job available
 
 
 ---
@@ -286,6 +286,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 28, 2026 at 00:00 UTC_
+_Last updated: December 29, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
