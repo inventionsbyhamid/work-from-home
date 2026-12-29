@@ -18,20 +18,10 @@ Latest **100% remote** job opportunities in **Video Editor** from the past 30 da
 
 ---
 
-### 2. Video Editor at Winona
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Video Editor
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/video-editor-winona)
 
 ---
 
-
----
-
-**Total Jobs**: 2 positions available
+**Total Jobs**: 1 positions available
 
 ---
 
@@ -59,6 +49,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 28, 2026 at 00:01 UTC_
+_Last updated: December 29, 2026 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
