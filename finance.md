@@ -106,34 +106,10 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 10. Global Controller Americas at Customer.io
-
-💰 **Salary**: $250,000-$280,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/global-controller-americas-customer-io)
 
 ---
 
-### 11. Accounting Manager at Customer.io
-
-💰 **Salary**: $105,000-$122,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/accounting-manager-customer-io)
-
----
-
-
----
-
-**Total Jobs**: 11 positions available
+**Total Jobs**: 9 positions available
 
 ---
 
@@ -161,6 +137,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 29, 2026 at 00:00 UTC_
+_Last updated: December 30, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
