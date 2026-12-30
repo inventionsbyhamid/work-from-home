@@ -29,7 +29,7 @@ Click on any category below to see all available remote positions. **All jobs ar
 - 🏠 **[DevOps](devops.md)** - 10 remote jobs available
 - 🏠 **[Engineering Manager](engineering-manager.md)** - 9 remote jobs available
 - 🏠 **[Executive Assistant](executive-assistant.md)** - 3 remote jobs available
-- 🏠 **[Finance](finance.md)** - 11 remote jobs available
+- 🏠 **[Finance](finance.md)** - 9 remote jobs available
 - 🏠 **[Frontend](frontend.md)** - 3 remote jobs available
 - 🏠 **[Fullstack](fullstack.md)** - 8 remote jobs available
 - 🏠 **[Graphic Design](graphic-design.md)** - 1 remote job available
@@ -38,7 +38,7 @@ Click on any category below to see all available remote positions. **All jobs ar
 - 🏠 **[Legal](legal.md)** - 4 remote jobs available
 - 🏠 **[Marketing](marketing.md)** - 30 remote jobs available
 - 🏠 **[Product Designer](product-designer.md)** - 2 remote jobs available
-- 🏠 **[Product Manager](product-manager.md)** - 12 remote jobs available
+- 🏠 **[Product Manager](product-manager.md)** - 11 remote jobs available
 - 🏠 **[Project Manager](project-manager.md)** - 6 remote jobs available
 - 🏠 **[Quality Assurance (QA)](quality-assurance-qa.md)** - 1 remote job available
 - 🏠 **[Research](research.md)** - 6 remote jobs available
@@ -286,6 +286,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 29, 2026 at 00:00 UTC_
+_Last updated: December 30, 2026 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
