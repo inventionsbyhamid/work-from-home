@@ -150,20 +150,10 @@ Latest **100% remote** job opportunities in **Security Engineer** from the past 
 
 ---
 
-### 15. Senior Business Development Executive, Web3 Security at Nethermind
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Security Engineer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-business-development-executive-web3-security-nethermind)
 
 ---
 
-
----
-
-**Total Jobs**: 15 positions available
+**Total Jobs**: 14 positions available
 
 ---
 
@@ -191,6 +181,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 31, 2026 at 00:00 UTC_
+_Last updated: January 01, 2027 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
