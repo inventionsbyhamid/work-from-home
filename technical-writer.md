@@ -18,20 +18,10 @@ Latest **100% remote** job opportunities in **Technical Writer** from the past 3
 
 ---
 
-### 2. Technical Writer at GitLab
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Technical Writer
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/technical-writer-gitlab)
 
 ---
 
-
----
-
-**Total Jobs**: 2 positions available
+**Total Jobs**: 1 positions available
 
 ---
 
@@ -59,6 +49,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 31, 2026 at 00:01 UTC_
+_Last updated: January 01, 2027 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
