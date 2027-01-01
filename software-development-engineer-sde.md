@@ -196,42 +196,10 @@ Latest **100% remote** job opportunities in **Software Development Engineer (SDE
 
 ---
 
-### 19. Engineering Manager, Americas at Customer.io
-
-💰 **Salary**: $185,000-$215,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-americas-customer-io)
 
 ---
 
-### 20. Staff Developer Advocate, Content at LiveKit
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/staff-developer-advocate-content-livekit)
-
----
-
-### 21. Senior Infrastructure Engineer at LiveKit
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Software Development Engineer (SDE)
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-infrastructure-engineer-livekit)
-
----
-
-
----
-
-**Total Jobs**: 21 positions available
+**Total Jobs**: 18 positions available
 
 ---
 
@@ -259,6 +227,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 31, 2026 at 00:01 UTC_
+_Last updated: January 01, 2027 at 00:01 UTC_
 
 **Made with ❤️ by the True Work From Home team**
