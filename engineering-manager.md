@@ -94,22 +94,10 @@ Latest **100% remote** job opportunities in **Engineering Manager** from the pas
 
 ---
 
-### 9. Engineering Manager, Americas at Customer.io
-
-💰 **Salary**: $185,000-$215,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Engineering Manager
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/engineering-manager-americas-customer-io)
 
 ---
 
-
----
-
-**Total Jobs**: 9 positions available
+**Total Jobs**: 8 positions available
 
 ---
 
@@ -137,6 +125,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: December 31, 2026 at 00:00 UTC_
+_Last updated: January 01, 2027 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
