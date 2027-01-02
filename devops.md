@@ -80,30 +80,10 @@ Latest **100% remote** job opportunities in **DevOps** from the past 30 days. Al
 
 ---
 
-### 8. Senior Security Operations Engineer at Lido
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/senior-security-operations-engineer-lido)
 
 ---
 
-### 9. Software Engineer, Pipelines at Supabase
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: DevOps
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/software-engineer-pipelines-supabase)
-
----
-
-
----
-
-**Total Jobs**: 9 positions available
+**Total Jobs**: 7 positions available
 
 ---
 
@@ -131,6 +111,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: January 01, 2027 at 00:00 UTC_
+_Last updated: January 02, 2027 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
