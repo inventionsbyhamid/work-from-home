@@ -84,22 +84,10 @@ Latest **100% remote** job opportunities in **Finance** from the past 30 days. A
 
 ---
 
-### 8. Director, GTM Finance Americas at Customer.io
-
-💰 **Salary**: $200,000-$260,000 USD
-
-🌍 **Location**: Worldwide
-
-📍 **Category**: Finance
-
-🔗 **Apply**: [View Job Details & Apply](https://trueworkfromhome.com/director-gtm-finance-americas-customer-io)
 
 ---
 
-
----
-
-**Total Jobs**: 8 positions available
+**Total Jobs**: 7 positions available
 
 ---
 
@@ -127,6 +115,6 @@ True Work From Home is a curated platform for **100% remote job opportunities** 
 
 ---
 
-_Last updated: January 01, 2027 at 00:00 UTC_
+_Last updated: January 02, 2027 at 00:00 UTC_
 
 **Made with ❤️ by the True Work From Home team**
